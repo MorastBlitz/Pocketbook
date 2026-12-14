@@ -1,0 +1,46 @@
+/*
+ * logic.h: exercise generators and scoring for "Denksport",
+ * independent of InkView (testable on the build host).
+ */
+#ifndef DENKSPORT_LOGIC_H
+#define DENKSPORT_LOGIC_H
+
+enum { Q_NUM, Q_CHOICE };                    /* answer by keypad / by button */
+enum { D_TEXT, D_COMPARE, D_CLOCK, D_DOTS, D_SEQ };
+
+#define MAXDOTS 20
+
+typedef struct {
+    int kind;            /* Q_NUM or Q_CHOICE */
+    int draw;            /* how the question is shown */
+    char text[64];       /* main text (D_TEXT / D_SEQ / digits to remember) */
+    char left[32], right[32];  /* D_COMPARE */
+    int hour, minute;    /* D_CLOCK */
+    int ndots, dx[MAXDOTS], dy[MAXDOTS], dr[MAXDOTS];  /* D_DOTS, coords in 0..999 */
+    int show_ms;         /* >0: show for this long, then hide and ask */
+    char answer[16];     /* Q_NUM: expected digits */
+    int nchoices;        /* Q_CHOICE */
+    char choices[4][24];
+    int correct;         /* Q_CHOICE: index of right choice */
+} Question;
+
+enum { EX_RECHNEN, EX_VERGLEICH, EX_FOLGEN, EX_UHR, EX_PUNKTE, EX_ZIFFERN, NEX };
+
+typedef struct {
+    const char *name;
+    const char *info;
+    int count;           /* questions per round */
+    int ref_secs;        /* time for a "100" round with no errors */
+} ExerciseInfo;
+
+extern const ExerciseInfo exercises[NEX];
+
+void ds_seed(unsigned s);
+
+/* q_index counts from 0; for EX_ZIFFERN, level is the current digit span */
+void ds_make(int ex, int q_index, int level, Question *q);
+
+/* 0..100 value of a finished round */
+int  ds_value(int ex, int secs, int errors);
+
+#endif

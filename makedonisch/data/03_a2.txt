@@ -1,0 +1,418 @@
+@ a2_shop | A2 | Einkaufen und Preise | Купување
+N: Höflich bitten: »Дајте ми …« (Geben Sie mir …), »Дали имате …?« (Haben Sie …?), »Може ли …?« (Kann ich …? / Ist es möglich …?). Das »Вие« verlangt die 2. Person Plural: имате, дајте.
+N: Die Zehner: десет, дваесет, триесет, четириесет, педесет, шеесет, седумдесет, осумдесет, деведесет, сто. Zusammengesetzte Zahlen bindet man mit »и«: дваесет и еден (21), педесет и пет (55).
+N: Die Währung ist der mazedonische Denar (денар, MKD). Euro werden an touristischen Orten oft angenommen, aber nicht überall. Karten funktionieren in Städten gut.
+N: Nach Preisen fragt man: »Колку чини?« (Singular) und »Колку чинат?« (Plural).
+W: чини | kostet
+W: скап | teuer
+W: евтин | billig
+W: пари | Geld
+W: денар | Denar
+W: евро | Euro
+W: плаќам | ich bezahle
+W: сметка | Rechnung
+W: кеса | Tüte, Beutel
+W: попуст | Rabatt
+W: продавач | Verkäufer
+W: килограм | Kilogramm
+W: литар | Liter
+W: свеж | frisch
+W: триесет | dreißig
+W: педесет | fünfzig
+W: сто | hundert
+W: илјада | tausend
+S: Колку чини ова? | Was kostet das?
+S: Ова чини сто денари. | Das kostet hundert Denar.
+S: Премногу е скапо. | Das ist zu teuer.
+S: Дали има попуст? | Gibt es einen Rabatt?
+S: Дајте ми еден килограм јаболка, ве молам. | Geben Sie mir bitte ein Kilo Äpfel.
+S: Дали имате свеж леб? | Haben Sie frisches Brot?
+S: Колку пари имаш? | Wie viel Geld hast du?
+S: Плаќам со картичка. | Ich zahle mit Karte.
+G: Колку ___ ова? | чини | чинам | чинат | Was kostet das?
+G: Јас ___ со картичка. | плаќам | плаќаш | плаќа | Ich zahle mit Karte.
+G: Колку пари ___? | имаш | имам | има | Wie viel Geld hast du?
+G: Дали ___ свеж леб? | имате | имаме | имам | Haben Sie frisches Brot?
+G: Ова е ___. | евтино | евтин | евтина | Das ist billig.
+
+@ a2_restaurant | A2 | Im Restaurant | Во ресторан
+N: »Ве молам« bedeutet »bitte« und passt bei Bitten und Bestellungen. »Пријатно« wünscht man vor dem Essen, wenn man »Guten Appetit« sagen will.
+N: Typische Gerichte: Тавче гравче (Bohnen im Tonschälchen, das Nationalgericht), Шопска салата (Tomaten, Gurken und Käse), Ајвар (Paprikacreme), Бурек (Blätterteig mit Käse oder Fleisch), Ракија (Obstbrand).
+N: Trinkgeld: Etwa zehn Prozent sind üblich. Man gibt es meist direkt beim Bezahlen.
+N: Höfliche Anrede mit »Вие«: Што препорачувате? (препорачувам → препорачувате). Wenn mehrere Personen sprechen, passt die gleiche Form.
+W: мени | Speisekarte
+W: келнер | Kellner
+W: маса | Tisch
+W: резервација | Reservierung
+W: предјадење | Vorspeise
+W: десерт | Nachtisch
+W: чинија | Teller
+W: вилушка | Gabel
+W: лажица | Löffel
+W: порачувам | ich bestelle
+W: препорачувам | ich empfehle
+W: тавче гравче | Tavče gravče (Bohnengericht)
+W: шопска салата | Schopska-Salat
+W: ајвар | Ajvar (Paprikacreme)
+W: бурек | Burek
+W: ракија | Rakija (Obstbrand)
+W: пријатно | guten Appetit
+S: Една маса за двајца, ве молам. | Einen Tisch für zwei Personen, bitte.
+S: Имам резервација на име Марковски. | Ich habe eine Reservierung auf den Namen Markovski.
+S: Може ли менито? | Könnte ich die Speisekarte haben?
+S: Што препорачувате? | Was empfehlen Sie?
+S: Јас ќе земам тавче гравче. | Ich nehme Tavče gravče.
+S: За пијалок, една вода, ве молам. | Zum Trinken ein Wasser, bitte.
+S: Сметката, ве молам. | Die Rechnung, bitte.
+G: Што ___? | препорачувате | препорачувам | препорачува | Was empfehlen Sie?
+G: Една маса ___ двајца. | за | од | со | Einen Tisch für zwei.
+G: Дали ___ резервација? | имате | имам | имаат | Haben Sie eine Reservierung?
+G: Сметката, ___ молам. | ве | ми | те | Die Rechnung, bitte.
+
+@ a2_day | A2 | Tagesablauf | Секојдневие
+N: Reflexive Verben haben ein kleines »се«: се будам (ich wache auf), се миам (ich wasche mich), се облекувам (ich ziehe mich an). Das »се« steht vor dem Verb: јас се будам, ти се будиш, тој се буди.
+N: Häufigkeit: секогаш (immer), често (oft), понекогаш (manchmal), ретко (selten), никогаш (nie). Mit »никогаш« steht trotzdem »не« beim Verb: Никогаш не доцнам. Die doppelte Verneinung ist normal.
+N: Die Uhrzeit: »во седум« heißt »um sieben«, »од осум до четири« heißt »von acht bis vier«. Bei Tageszeiten sagt man: наутро (morgens), во пладне (mittags), навечер (abends).
+W: се будам | ich wache auf
+W: станувам | ich stehe auf
+W: се миам | ich wasche mich
+W: се облекувам | ich ziehe mich an
+W: доручкувам | ich frühstücke
+W: ручам | ich esse zu Mittag
+W: вечерам | ich esse zu Abend
+W: се враќам | ich komme zurück
+W: заспивам | ich schlafe ein
+W: секогаш | immer
+W: често | oft
+W: понекогаш | manchmal
+W: никогаш | nie
+W: работа | Arbeit
+W: пладне | Mittag
+W: навечер | am Abend, abends
+W: наутро | am Morgen, morgens
+W: доцнам | ich komme zu spät
+S: Секое утро станувам во седум. | Jeden Morgen stehe ich um sieben auf.
+S: Доручкувам дома. | Ich frühstücke zu Hause.
+S: Од осум до четири работам. | Von acht bis vier arbeite ich.
+S: Ручам во пладне. | Ich esse zur Mittagszeit.
+S: Навечер гледам телевизија. | Abends sehe ich fern.
+S: Никогаш не доцнам. | Ich komme nie zu spät.
+S: Се враќам дома во пет. | Ich komme um fünf nach Hause.
+S: Често заспивам рано. | Oft schlafe ich früh ein.
+G: Јас се ___ рано. | будам | будиш | буди | Ich wache früh auf.
+G: Тој се ___ дома. | враќа | враќам | враќаме | Er kommt nach Hause zurück.
+G: Ние ___ во шест. | вечераме | вечерам | вечераат | Wir essen um sechs zu Abend.
+G: Никогаш ___ доцнам. | не | ќе | сум | Ich komme nie zu spät.
+
+@ a2_home | A2 | Wohnen | Домување
+N: Ortsangaben: на (auf), во (in), пред (vor), зад (hinter), под (unter), над (über), покрај (neben), меѓу (zwischen). Sie stehen immer vor dem Nomen: на масата, под креветот.
+N: Artikel: стан → станот, соба → собата, прозорец → прозорецот, врата (Tür) → вратата. Der Plural von соба ist соби, von маса маси; feminine Nomen auf -а bilden ihn meist mit -и.
+N: Stockwerke: прв кат, втор кат, трет кат (Ordnungszahlen прв, втор, трет, четврти, петти). Beispiel: Живееме на трет кат.
+W: соба | Zimmer
+W: кујна | Küche
+W: бања | Badezimmer
+W: спална соба | Schlafzimmer
+W: дневна соба | Wohnzimmer
+W: балкон | Balkon
+W: врата | Tür
+W: прозорец | Fenster
+W: кревет | Bett
+W: стол | Stuhl
+W: шкаф | Schrank
+W: кирија | Miete
+W: сосед | Nachbar
+W: клуч | Schlüssel
+W: мачка | Katze
+W: пред | vor
+W: зад | hinter
+W: под | unter
+W: над | über
+W: покрај | neben
+S: Мојот стан има две соби. | Meine Wohnung hat zwei Zimmer.
+S: Масата е во кујната. | Der Tisch ist in der Küche.
+S: Книгата е на масата. | Das Buch liegt auf dem Tisch.
+S: Мачката е под креветот. | Die Katze ist unter dem Bett.
+S: Каде е клучот? | Wo ist der Schlüssel?
+S: Клучот е пред вратата. | Der Schlüssel liegt vor der Tür.
+S: Живееме на трет кат. | Wir wohnen im dritten Stock.
+S: Кирија плаќам секој месец. | Ich zahle jeden Monat Miete.
+S: Нашиот сосед е мил. | Unser Nachbar ist nett.
+G: Мачката е ___ креветот. | под | од | за | Die Katze ist unter dem Bett.
+G: Книгата е ___ масата. | на | од | кон | Das Buch liegt auf dem Tisch.
+G: Мојот стан има ___ соби. | две | два | еден | Meine Wohnung hat zwei Zimmer.
+G: ___ е клучот? | Каде | Кој | Кога | Wo ist der Schlüssel?
+
+@ a2_body | A2 | Körper und Gesundheit | Тело и здравје
+N: »Боли« ist unpersönlich: Ме боли главата (mir tut der Kopf weh), Го боли грбот (ihm tut der Rücken weh), Ја боли ногата (ihr tut das Bein weh). Der Körperteil trägt den Artikel: главата, грлото.
+N: Die kurzen Pronomen: ме (mich), те (dich), го (ihn), ја (sie), нѐ (uns), ве (euch), ги (sie) – ми (mir), ти (dir), му (ihm), ѝ (ihr), ни (uns), ви (euch), им (ihnen). Sie stehen vor dem Verb.
+N: »Треба да …« bedeutet »man muss / ich muss …«: Треба да одам кај лекар. In Notfällen wählt man in Nordmazedonien die 112.
+W: глава | Kopf
+W: нога | Bein, Fuß
+W: уво | Ohr
+W: уста | Mund
+W: заб | Zahn
+W: срце | Herz
+W: стомак | Bauch, Magen
+W: грб | Rücken
+W: грло | Hals
+W: болен | krank
+W: здрав | gesund
+W: болка | Schmerz
+W: температура | Fieber, Temperatur
+W: лекар | Arzt
+W: аптека | Apotheke
+W: лек | Medikament
+W: прехлада | Erkältung
+W: боли | tut weh
+S: Ме боли главата. | Mir tut der Kopf weh.
+S: Болен сум. | Ich bin krank.
+S: Имам температура. | Ich habe Fieber.
+S: Треба да одам кај лекар. | Ich muss zum Arzt gehen.
+S: Земи го лекот три пати на ден. | Nimm das Medikament dreimal am Tag.
+S: Ме боли грлото и имам прехлада. | Mein Hals tut weh und ich bin erkältet.
+S: Каде е најблиската аптека? | Wo ist die nächste Apotheke?
+G: Ме ___ главата. | боли | болам | болиш | Mir tut der Kopf weh.
+G: Таа е ___. | болна | болен | болно | Sie ist krank.
+G: Треба да одам ___ лекар. | кај | од | со | Ich muss zum Arzt gehen.
+G: Му ___ стомакот. | боли | болам | болат | Ihm tut der Bauch weh.
+
+@ a2_months | A2 | Monate und Jahreszeiten | Месеци
+N: Monatsnamen schreibt man klein: јануари, февруари, март, април, мај, јуни, јули, август, септември, октомври, ноември, декември. Mit »во« sagt man »im«: во јануари.
+N: Die vier Jahreszeiten: пролет, лето, есен, зима – mit Artikel пролетта, летото, есента, зимата. Du kennst лето und зима schon aus dem Alphabet.
+N: Das Datum: »Која е датата денес?« – »Денес е пети март.« Mit Ordnungszahlen: првиот јануари (der erste Januar).
+W: пролет | Frühling
+W: есен | Herbst
+W: јануари | Januar
+W: февруари | Februar
+W: март | März
+W: април | April
+W: мај | Mai
+W: јуни | Juni
+W: јули | Juli
+W: август | August
+W: септември | September
+W: октомври | Oktober
+W: ноември | November
+W: декември | Dezember
+W: месец | Monat
+W: датум | Datum
+S: Јануари е првиот месец. | Der Januar ist der erste Monat.
+S: Во лето е топло, а во зима е студено. | Im Sommer ist es warm und im Winter kalt.
+S: Мојот роденден е во април. | Mein Geburtstag ist im April.
+S: Годината има дванаесет месеци. | Das Jahr hat zwölf Monate.
+S: Која е датата денес? | Welches Datum ist heute?
+S: Есента е убава. | Der Herbst ist schön.
+S: Пролетта доаѓа во март. | Der Frühling kommt im März.
+S: Од јуни до август е лето. | Von Juni bis August ist Sommer.
+G: Мојот роденден е ___ мај. | во | на | од | Mein Geburtstag ist im Mai.
+G: Годината има ___ месеци. | дванаесет | единаесет | дваесет | Das Jahr hat zwölf Monate.
+G: Од јуни до ___ е лето. | август | март | декември | Von Juni bis August ist Sommer.
+G: ___ е датата денес? | Која | Кој | Кое | Welches Datum ist heute?
+
+@ a2_weather | A2 | Wetter | Времето
+N: Das Wetter beschreibt man unpersönlich mit »е« und einem Adverb: сончево е, облачно е, ладно е, жешко е. Nach dem Wetter fragt man: »Какво е времето?« (Wie ist das Wetter?)
+N: Futur mit »ќе«: ќе врне (es wird regnen), ќе падне снег (es wird schneien). Die Partikel »ќе« steht direkt vor dem Verb.
+N: »Надвор« heißt »draußen«. Temperaturen: дваесет степени (20 Grad), минус пет степени (minus 5 Grad). Nach Zahlen steht der Plural.
+W: време | Wetter, Zeit
+W: сонце | Sonne
+W: дожд | Regen
+W: снег | Schnee
+W: облак | Wolke
+W: магла | Nebel
+W: бура | Sturm
+W: врне | es regnet
+W: паѓа снег | es schneit
+W: степен | Grad
+W: грмотевица | Gewitter
+W: ветровито | windig
+W: облачно | bewölkt
+W: сончево | sonnig
+W: ладно | kühl
+W: жешко | heiß
+W: надвор | draußen
+S: Какво е времето денес? | Wie ist das Wetter heute?
+S: Денес е сончево и топло. | Heute ist es sonnig und warm.
+S: Утре ќе врне дожд. | Morgen wird es regnen.
+S: Во зима паѓа снег. | Im Winter schneit es.
+S: Денес има магла. | Heute ist es neblig.
+S: Надвор е осумнаесет степени. | Draußen sind es achtzehn Grad.
+S: Облачно е и ветровито. | Es ist bewölkt und windig.
+S: Летото е жешко. | Der Sommer ist heiß.
+G: ___ е времето денес? | Какво | Кој | Која | Wie ist das Wetter heute?
+G: Утре ___ врне. | ќе | сум | си | Morgen wird es regnen.
+G: Денес е ___. | сончево | сончев | сончева | Heute ist es sonnig.
+G: Надвор е дваесет ___. | степени | степен | степена | Draußen sind es zwanzig Grad.
+
+@ a2_travel | A2 | Reisen und Verkehr | Патување
+N: Verkehrsmittel: »со« + Verkehrsmittel: со автобус, со воз, со авион, со такси, со велосипед. »До« nennt das Ziel: билет до Охрид (Fahrkarte nach Ohrid).
+N: Wichtige Orte: Скопје (Hauptstadt), Охрид (am Ohridsee, UNESCO-Welterbe), Битола, Прилеп, Тетово, Струга. Fernbusse sind das wichtigste Verkehrsmittel zwischen den Städten.
+N: Mit »кога« fragt man nach der Zeit: Кога тргнува возот? Mit »од кој« fragt man nach dem Ausgangspunkt: од кој перон?
+W: автобус | Bus
+W: воз | Zug
+W: авион | Flugzeug
+W: такси | Taxi
+W: велосипед | Fahrrad
+W: автомобил | Auto
+W: билет | Fahrkarte, Ticket
+W: патување | Reise
+W: багаж | Gepäck
+W: пасош | Reisepass
+W: граница | Grenze
+W: перон | Bahnsteig
+W: аеродром | Flughafen
+W: тргнува | fährt ab
+W: пристигнува | kommt an
+W: доцни | hat Verspätung
+W: возен ред | Fahrplan
+S: Еден билет до Охрид, ве молам. | Eine Fahrkarte nach Ohrid, bitte.
+S: Кога тргнува возот? | Wann fährt der Zug ab?
+S: Автобусот доцни десет минути. | Der Bus hat zehn Minuten Verspätung.
+S: Од кој перон тргнува? | Von welchem Bahnsteig fährt er ab?
+S: Го имам пасошот. | Ich habe den Reisepass dabei.
+S: Авионот пристигнува во три. | Das Flugzeug kommt um drei an.
+S: Патувам со автобус. | Ich reise mit dem Bus.
+S: Каде е аеродромот? | Wo ist der Flughafen?
+G: Еден билет ___ Охрид. | до | од | со | Eine Fahrkarte nach Ohrid.
+G: Кога ___ возот? | тргнува | тргнувам | тргнуваш | Wann fährt der Zug ab?
+G: Патувам ___ воз. | со | во | за | Ich reise mit dem Zug.
+G: Автобусот ___ десет минути. | доцни | доцнам | доцниш | Der Bus hat zehn Minuten Verspätung.
+
+@ a2_aorist | A2 | Vergangenheit: der Aorist | Минато време
+N: Der Aorist beschreibt abgeschlossene Handlungen in der Vergangenheit (wie das deutsche Perfekt oder Präteritum: »ich kaufte«, »ich habe gekauft«). Endungen der -в-Verben: -в, -Ø, -Ø, -вме, -вте, -ја: купив, купи, купи, купивме, купивте, купија.
+N: Häufige Verben sind unregelmäßig: дојдов – дојде – дојде – дојдовме – дојдовте – дојдоа; видов – виде – виде – видовме – видовте – видоа; реков – рече – рече – рековме – рековте – рекоа.
+N: Viele Verben haben zwei Formen: unvollendet (купувам = ich kaufe regelmäßig oder gerade) und vollendet (купам, Aorist купив = ich kaufe etwas ein einziges Mal, ich habe es gekauft).
+N: Wenn man »ich« betont, setzt man »јас« davor. Die Verbform allein reicht aber: Вчера купив леб.
+W: купив | ich habe gekauft
+W: видов | ich habe gesehen
+W: дојдов | ich bin gekommen
+W: отидов | ich bin gegangen
+W: јадев | ich habe gegessen
+W: пиев | ich habe getrunken
+W: прочитав | ich habe gelesen
+W: напишав | ich habe geschrieben
+W: платив | ich habe bezahlt
+W: најдов | ich habe gefunden
+W: дадов | ich habe gegeben
+W: зедов | ich habe genommen
+W: реков | ich habe gesagt
+W: разбрав | ich habe verstanden
+W: научив | ich habe gelernt
+W: минатата година | letztes Jahr
+W: веќе | schon, bereits
+S: Вчера купив нов телефон. | Gestern habe ich ein neues Telefon gekauft.
+S: Јас ја видов Ана во градот. | Ich habe Ana in der Stadt gesehen.
+S: Минатата година отидовме во Охрид. | Letztes Jahr fuhren wir nach Ohrid.
+S: Дојдов дома во шест. | Ich kam um sechs nach Hause.
+S: Тие ја прочитаа книгата. | Sie haben das Buch gelesen.
+S: Што јадевте за ручек? | Was habt ihr zum Mittagessen gegessen?
+S: Веќе платив. | Ich habe schon bezahlt.
+S: Му дадов книга. | Ich gab ihm ein Buch.
+G: Вчера јас ___ нов телефон. | купив | купувам | ќе купам | Gestern kaufte ich ein neues Telefon.
+G: Минатата година ние ___ во Охрид. | отидовме | отидов | отидоа | Letztes Jahr fuhren wir nach Ohrid.
+G: Тие ___ книгата. | прочитаа | прочитавме | прочитав | Sie haben das Buch gelesen.
+G: Јас ___ дома во шест. | дојдов | дојде | дојдоа | Ich kam um sechs nach Hause.
+
+@ a2_future | A2 | Zukunft und Pläne | Планови
+N: Futur: »ќе« + Präsens: ќе одам, ќе одиш, ќе оди … Die Verneinung lautet »нема да« + Präsens: Нема да дојдам утре (ich werde morgen nicht kommen).
+N: »Ќе« steht direkt vor dem Verb; kurze Pronomen schieben sich dazwischen: ќе ти купам подарок (ich werde dir ein Geschenk kaufen).
+N: Mit vollendeten Verben (дојдам, купам) plant man etwas Einmaliges: Ќе купам леб. Mit unvollendeten Verben (купувам) beschreibt man Wiederholtes: Ќе купувам леб секој ден.
+N: Vermutungen: можеби (vielleicht), сигурно (sicher), веројатно (wahrscheinlich).
+W: ќе | werden (Futurpartikel)
+W: нема да | werde nicht
+W: планирам | ich plane
+W: одмор | Urlaub, Ferien
+W: викенд | Wochenende
+W: подоцна | später
+W: наскоро | bald
+W: можеби | vielleicht
+W: сигурно | sicher
+W: посета | Besuch
+W: роденден | Geburtstag
+W: подарок | Geschenk
+W: покана | Einladung
+W: прошетка | Spaziergang
+W: веднаш | sofort
+W: следната недела | nächste Woche
+S: Утре ќе одам на работа. | Morgen gehe ich zur Arbeit.
+S: Следната недела ќе патуваме во Грција. | Nächste Woche reisen wir nach Griechenland.
+S: Нема да дојдам утре. | Ich werde morgen nicht kommen.
+S: Можеби ќе врне. | Vielleicht wird es regnen.
+S: Што ќе правиш за викенд? | Was machst du am Wochenende?
+S: Наскоро имам роденден. | Bald habe ich Geburtstag.
+S: Ќе ти купам подарок. | Ich werde dir ein Geschenk kaufen.
+S: Ќе се видиме подоцна. | Wir sehen uns später.
+G: Утре ___ одам на работа. | ќе | сум | нема | Morgen gehe ich zur Arbeit.
+G: ___ да дојдам утре. | Нема | Не | Ќе | Ich werde morgen nicht kommen.
+G: Што ___ правиш за викенд? | ќе | сум | нема | Was machst du am Wochenende?
+G: Можеби ___ врне. | ќе | нема | сум | Vielleicht wird es regnen.
+
+@ a2_hobby | A2 | Freizeit und Hobbys | Слободно време
+N: »Gern machen« sagt man mit »сакам да« + Präsens in der passenden Person: Сакам да пливам, Сакаш да пливаш, Тој сака да плива. Es gibt keinen Infinitiv!
+N: Das ist eine Besonderheit der Balkansprachen: Statt »Ich will schwimmen« sagt man wörtlich »Ich will, dass ich schwimme«. Die Person muss in beiden Teilen übereinstimmen.
+N: Instrumente: свирам гитара, свирам пијано. »Свирам« passt auch für »spielen« bei Musik, »играм« für Spiele und Sport: играм фудбал, играм шах.
+N: »Секој« heißt »jeder«: секој ден (jeden Tag), секој викенд (jedes Wochenende).
+W: хоби | Hobby
+W: музика | Musik
+W: спорт | Sport
+W: фудбал | Fußball
+W: пливање | Schwimmen
+W: танцување | Tanzen
+W: готвење | Kochen
+W: шетање | Spazierengehen
+W: планина | Berg, Gebirge
+W: екскурзија | Ausflug
+W: свирам | ich spiele (Instrument)
+W: пеам | ich singe
+W: цртам | ich zeichne
+W: играм | ich spiele
+W: слободно време | Freizeit
+W: убаво | schön, gut (Adverb)
+W: секој | jeder
+S: Во слободно време читам и слушам музика. | In meiner Freizeit lese ich und höre Musik.
+S: Сакам да играм фудбал. | Ich spiele gern Fußball.
+S: Тие одат на планина секој викенд. | Sie gehen jedes Wochenende ins Gebirge.
+S: Таа убаво пее. | Sie singt schön.
+S: Мојот брат свири гитара. | Mein Bruder spielt Gitarre.
+S: Што ти е хобито? | Was ist dein Hobby?
+S: Сакам да готвам. | Ich koche gern.
+S: Ние пливаме во езерото. | Wir schwimmen im See.
+G: Тој ___ гитара. | свири | свирам | свириш | Er spielt Gitarre.
+G: Сакам да ___. | пливам | пливаш | плива | Ich schwimme gern.
+G: Таа убаво ___. | пее | пеам | пееш | Sie singt schön.
+G: Ние ___ фудбал. | играме | играм | играат | Wir spielen Fußball.
+
+@ a2_clothes | A2 | Kleidung und Aussehen | Облека и изглед
+N: Demonstrativpronomen: овој, оваа, ова, овие (dieser, diese, dies, diese – nah), тој, таа, тоа, тие (der/die/das da) und оној, онаа, она, оние (jener, entfernt).
+N: »Ми се допаѓа« sagt, was einem gefällt: Ми се допаѓа јакната. Im Plural: Ми се допаѓаат чевлите. Das Subjekt ist die Sache, die gefällt.
+N: »Носам« bedeutet »tragen« (in der Hand oder am Körper): носам очила, носам јакна.
+N: Beschreibungen: висок/висока (groß), низок/ниска (klein), слаб/слаба (schlank), млад/млада (jung).
+W: облека | Kleidung
+W: кошула | Hemd
+W: панталони | Hose
+W: фустан | Kleid
+W: јакна | Jacke
+W: чевли | Schuhe
+W: чорапи | Socken
+W: капа | Mütze
+W: џемпер | Pullover
+W: очила | Brille
+W: часовник | Uhr
+W: носам | ich trage
+W: висок | groß (gewachsen)
+W: низок | klein (gewachsen)
+W: слаб | schlank
+W: млад | jung
+W: коса | Haar
+W: брада | Bart
+S: Таа носи црвен фустан. | Sie trägt ein rotes Kleid.
+S: Ми се допаѓа оваа јакна. | Mir gefällt diese Jacke.
+S: Овие чевли се премали. | Diese Schuhe sind zu klein.
+S: Тој е висок и има црна коса. | Er ist groß und hat schwarze Haare.
+S: Која големина носиш? | Welche Größe trägst du?
+S: Облеката е нова. | Die Kleidung ist neu.
+S: Дедо ми има бела брада. | Mein Opa hat einen weißen Bart.
+S: Таа е млада и слаба. | Sie ist jung und schlank.
+G: Таа ___ црвен фустан. | носи | носам | носиш | Sie trägt ein rotes Kleid.
+G: ___ се допаѓа оваа јакна. | Ми | Ме | Мој | Mir gefällt diese Jacke.
+G: Овие чевли се ___. | премали | премал | премала | Diese Schuhe sind zu klein.
+G: Тој е висок и има ___ коса. | црна | црн | црно | Er ist groß und hat schwarze Haare.

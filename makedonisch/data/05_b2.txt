@@ -1,0 +1,273 @@
+@ b2_society | B2 | Gesellschaft und Politik | Општество и политика
+N: Passiv mit »се«: Изборите се одржуваат (die Wahlen werden abgehalten). Das »се« mit der 3. Person ersetzt oft das Passiv; das Verb richtet sich nach dem Subjekt (Изборот се одржува, Изборите се одржуваат).
+N: Abstrakte Nomen auf -ија (демократија, корупција) und auf -ост (одговорност) sind weiblich: демократијата, одговорноста.
+N: Politischer Wortschatz: претседател на државата (Staatspräsident), претседател на владата (Ministerpräsident), министер за образование (Bildungsminister).
+N: Nordmazedonien ist seit 2020 NATO-Mitglied und seit 2005 EU-Beitrittskandidat.
+W: општество | Gesellschaft
+W: влада | Regierung
+W: парламент | Parlament
+W: претседател | Präsident
+W: избори | Wahlen
+W: закон | Gesetz
+W: демократија | Demokratie
+W: граѓанин | Bürger
+W: права | Rechte
+W: слобода | Freiheit
+W: партија | Partei
+W: министер | Minister
+W: држава | Staat
+W: реформа | Reform
+W: корупција | Korruption
+W: протест | Protest
+W: гласам | ich wähle, ich stimme ab
+W: членка | Mitgliedsland
+S: Парламентот го донесе новиот закон. | Das Parlament hat das neue Gesetz verabschiedet.
+S: Изборите се одржуваат на секои четири години. | Die Wahlen finden alle vier Jahre statt.
+S: Секој граѓанин има право да гласа. | Jeder Bürger hat das Recht zu wählen.
+S: Владата најави важни реформи. | Die Regierung hat wichtige Reformen angekündigt.
+S: Корупцијата е сериозен проблем. | Korruption ist ein ernstes Problem.
+S: Земјата сака да стане членка на Европската унија. | Das Land will Mitglied der Europäischen Union werden.
+S: Илјадници луѓе излегоа на протест. | Tausende Menschen gingen zum Protest auf die Straße.
+S: Слободата на говорот е основно право. | Die Meinungsfreiheit ist ein Grundrecht.
+G: Секој граѓанин има право ___ гласа. | да | ќе | би | Jeder Bürger hat das Recht zu wählen.
+G: Изборите се ___ на секои четири години. | одржуваат | одржува | одржувам | Die Wahlen werden alle vier Jahre abgehalten.
+G: Земјата сака да стане ___ на Европската унија. | членка | член | членови | Das Land will Mitglied der EU werden.
+G: Парламентот го ___ новиот закон. | донесе | носам | носат | Das Parlament verabschiedete das neue Gesetz.
+
+@ b2_economy | B2 | Wirtschaft und Geld | Економија и пари
+N: Komparativ und Superlativ: по- und нај-: скап – поскап – најскап; брзо – побрзо – најбрзо. Vergleich mit »од« oder »отколку«: поголем од … / поголем отколку …
+N: Fremdwörter bekommen Verbendungen -ирам: инвестирам, функционира, финансирам. In der 3. Person Singular enden sie auf -ира: компанијата инвестира.
+N: Statistik: процент (Prozent), милион, милијарда. Nach Zahlen steht der Plural: пет проценти (5 %).
+N: Nützliche Verben: заработувам (ich verdiene), трошам (ich gebe aus), штедам (ich spare), должам (ich schulde), плаќам (ich bezahle).
+W: економија | Wirtschaft
+W: компанија | Unternehmen
+W: инвестиција | Investition
+W: даноци | Steuern
+W: буџет | Budget, Haushalt
+W: кредит | Kredit
+W: штедам | ich spare
+W: инфлација | Inflation
+W: извоз | Export
+W: увоз | Import
+W: невработеност | Arbeitslosigkeit
+W: раст | Wachstum
+W: трошок | Kosten, Ausgabe
+W: профит | Gewinn
+W: потрошувач | Verbraucher
+W: понуда | Angebot
+W: побарувачка | Nachfrage
+W: заработувам | ich verdiene
+W: трошам | ich gebe aus
+S: Економијата расте побавно од минатата година. | Die Wirtschaft wächst langsamer als letztes Jahr.
+S: Инфлацијата ги зголеми цените. | Die Inflation hat die Preise erhöht.
+S: Многу млади луѓе се невработени. | Viele junge Menschen sind arbeitslos.
+S: Штедам пари за нов стан. | Ich spare Geld für eine neue Wohnung.
+S: Компанијата инвестираше во нова фабрика. | Das Unternehmen investierte in eine neue Fabrik.
+S: Даноците се повисоки отколку лани. | Die Steuern sind höher als letztes Jahr.
+S: Земјата извезува облека и храна. | Das Land exportiert Kleidung und Lebensmittel.
+S: Потрошувачите бараат пониски цени. | Die Verbraucher verlangen niedrigere Preise.
+G: Економијата расте ___ од минатата година. | побавно | бавно | најбавно | Die Wirtschaft wächst langsamer als letztes Jahr.
+G: Инфлацијата ги ___ цените. | зголеми | зголемам | зголемуваш | Die Inflation erhöhte die Preise.
+G: Штедам пари ___ нов стан. | за | од | со | Ich spare Geld für eine neue Wohnung.
+G: Даноците се ___ отколку лани. | повисоки | висок | највисоки | Die Steuern sind höher als im letzten Jahr.
+
+@ b2_passive | B2 | Passiv und Partizipien | Пасив и партиципи
+N: Passiv, Variante 1: »се« + Verb in der 3. Person. Се зборува македонски (es wird Mazedonisch gesprochen). Се продаваат билети (Karten werden verkauft; das Verb passt zum Subjekt).
+N: Passiv, Variante 2: »сум« + Partizip, das sich nach dem Subjekt richtet: Мостот е изграден (m.), Куќата е изградена (f.), Селото е изградено (n.), Мостовите се изградени (Pl.).
+N: Der Handelnde steht mit »од страна на«: Законот е донесен од страна на парламентот. Das Partizip endet meist auf -н: направен, прочитан, изграден, основан.
+W: се гради | wird gebaut
+W: се зборува | wird gesprochen
+W: се продава | wird verkauft
+W: се употребува | wird verwendet
+W: се смета | man hält, gilt als
+W: изграден | gebaut
+W: основан | gegründet
+W: објавен | veröffentlicht
+W: затворен | geschlossen
+W: отворен | geöffnet
+W: направен | gemacht
+W: познат | bekannt
+W: поканет | eingeladen
+W: откриен | entdeckt
+W: од страна на | von (Handelnder)
+S: Македонски се зборува во Северна Македонија. | Mazedonisch wird in Nordmazedonien gesprochen.
+S: Мостот е изграден во 1990 година. | Die Brücke wurde 1990 gebaut.
+S: Универзитетот е основан во 1949 година. | Die Universität wurde 1949 gegründet.
+S: Книгата е објавена минатата година. | Das Buch wurde letztes Jahr veröffentlicht.
+S: Музејот е затворен во понеделник. | Das Museum ist montags geschlossen.
+S: Тој е познат пејач. | Er ist ein bekannter Sänger.
+S: Сме поканети на свадба. | Wir sind zu einer Hochzeit eingeladen.
+S: Се смета дека Охрид е еден од најстарите градови. | Man hält Ohrid für eine der ältesten Städte.
+G: Македонски се ___ во Скопје. | зборува | зборуваат | зборувам | Mazedonisch wird in Skopje gesprochen.
+G: Мостот е ___ во 1990 година. | изграден | изградена | изградено | Die Brücke wurde 1990 gebaut.
+G: Книгата е ___ минатата година. | објавена | објавен | објавено | Das Buch wurde letztes Jahr veröffentlicht.
+G: Музејот е ___ во понеделник. | затворен | затворена | затворено | Das Museum ist montags geschlossen.
+
+@ b2_reported | B2 | Berichten und Wiedergabeform | Пренесен говор
+N: Das Mazedonische hat eine eigene Form für Gehörtes und Vermutetes, den Renarrativ. Man bildet ihn mit dem l-Partizip: Тој бил болен (Er soll krank gewesen sein), Тој дошол (Er soll gekommen sein). Man nutzt ihn für Gerüchte, Nachrichten und Erzählungen, die man nicht selbst erlebt hat.
+N: Zum Vergleich: Тој беше болен (ich weiß es sicher, ich war dabei) – Тој бил болен (ich habe es gehört). Der Unterschied betrifft nicht die Zeit, sondern die Quelle des Wissens.
+N: Indirekte Rede: Тој рече дека ќе дојде. Die Zeitform wird meist nicht verschoben (im Deutschen steht oft Konjunktiv).
+N: Quellenangaben: според (laut), наводно (angeblich), се тврди (es wird behauptet), по информации од … (nach Angaben von …).
+W: според | laut, nach
+W: наводно | angeblich
+W: очигледно | offensichtlich
+W: всушност | eigentlich, in Wirklichkeit
+W: се вели | man sagt
+W: се тврди | es wird behauptet
+W: дека | dass
+W: слух | Gerücht
+W: извор | Quelle
+W: изјава | Aussage, Erklärung
+W: тврдам | ich behaupte
+W: објавувам | ich veröffentliche
+W: соопштувам | ich teile mit
+W: известувам | ich berichte
+W: новинар | Journalist
+W: извештај | Bericht
+S: Според вестите, утре ќе врне. | Laut den Nachrichten wird es morgen regnen.
+S: Тој рече дека ќе дојде подоцна. | Er sagte, dass er später kommen werde.
+S: Ми кажаа дека возот доцни. | Man sagte mir, dass der Zug Verspätung hat.
+S: Тој бил многу богат. | Er soll sehr reich gewesen sein.
+S: Наводно, министерот поднел оставка. | Angeblich ist der Minister zurückgetreten.
+S: Се тврди дека реката е загадена. | Es wird behauptet, dass der Fluss verschmutzt sei.
+S: Новинарот објави нов извештај. | Der Journalist veröffentlichte einen neuen Bericht.
+S: Сакам да знам кој е изворот. | Ich will wissen, wer die Quelle ist.
+G: ___ вестите, утре ќе врне. | Според | Освен | Покрај | Laut den Nachrichten wird es morgen regnen.
+G: Тој рече ___ ќе дојде подоцна. | дека | ако | иако | Er sagte, dass er später kommen werde.
+G: Тој ___ многу богат. | бил | бев | бевме | Er soll sehr reich gewesen sein.
+G: Новинарот ___ нов извештај. | објави | објавам | објавуваат | Der Journalist veröffentlichte einen neuen Bericht.
+
+@ b2_connect | B2 | Satzverknüpfung und Nebensätze | Сврзници и реченици
+N: Relativsätze: кој/која/кое/кои (der, die, das, die) oder die unveränderliche Partikel »што«: Човекот кој живее тука = Човекот што живее тука. Bei einem Objekt wiederholt man das Pronomen: Книгата што ја читам (das Buch, das ich lese).
+N: Konzessiv: иако (obwohl); kausal: бидејќи, затоа што (weil), затоа (deshalb); final: за да (damit); temporal: откако (nachdem), пред да (bevor), додека (während), додека не (bis), штом (sobald).
+N: Bedingung: ако (wenn), доколку (falls, formeller). Gegensatz: но, а, меѓутоа, сепак (trotzdem). Folge: така што (sodass), па.
+N: Ein guter Aufsatz gliedert sich so: прво, второ, на крајот; од една страна … од друга страна …
+W: иако | obwohl
+W: бидејќи | weil
+W: затоа | deshalb
+W: така што | sodass
+W: меѓутоа | jedoch
+W: сепак | trotzdem
+W: притоа | dabei
+W: доколку | falls
+W: откако | nachdem
+W: пред да | bevor
+W: додека не | bis
+W: штом | sobald
+W: од една страна | einerseits
+W: од друга страна | andererseits
+W: кој | der, welcher
+W: чиј | wessen (auch: dessen, deren)
+S: Иако е уморен, тој продолжува да работи. | Obwohl er müde ist, arbeitet er weiter.
+S: Не дојдов, бидејќи бев болен. | Ich kam nicht, weil ich krank war.
+S: Беше студено, меѓутоа излеговме на прошетка. | Es war kalt, trotzdem gingen wir spazieren.
+S: Ќе ти се јавам откако ќе стигнам. | Ich rufe dich an, nachdem ich angekommen bin.
+S: Чекај додека не завршам. | Warte, bis ich fertig bin.
+S: Човекот кој живее до мене е лекар. | Der Mann, der neben mir wohnt, ist Arzt.
+S: Книгата што ја читам е интересна. | Das Buch, das ich lese, ist interessant.
+S: Од една страна сакам да патувам, од друга страна немам пари. | Einerseits will ich reisen, andererseits habe ich kein Geld.
+G: ___ е уморен, тој продолжува. | Иако | Бидејќи | Освен | Obwohl er müde ist, macht er weiter.
+G: Не дојдов, ___ бев болен. | бидејќи | иако | пред | Ich kam nicht, weil ich krank war.
+G: Чекај ___ не завршам. | додека | откако | пред | Warte, bis ich fertig bin.
+G: Човекот ___ живее до мене е лекар. | кој | кои | која | Der Mann, der neben mir wohnt, ist Arzt.
+
+@ b2_history | B2 | Geschichte und Kultur | Историја и култура
+N: Geschichte in Kürze: Im Mittelalter entstand in Ohrid die Literaturschule des heiligen Klemens und des heiligen Naum (9./10. Jh.). 1903 fand der Ilinden-Aufstand statt. Nach 1945 wurde die Standardsprache kodifiziert (u. a. durch Blaže Koneski). 1991 wurde die Unabhängigkeit erklärt; seit 2019 heißt das Land Nordmazedonien.
+N: Beim Erzählen von Geschichte nutzt man oft den Renarrativ (l-Partizip): Тој основал школа (er soll eine Schule gegründet haben) – oder den Aorist.
+N: Bekannte Persönlichkeiten: Мајка Тереза (Mutter Teresa, in Skopje geboren), Блаже Конески (Dichter und Sprachwissenschaftler), Кочо Рацин (Dichter). Ohrid ist als Natur- und Kulturerbe auf der UNESCO-Welterbeliste.
+N: Das Datum liest man mit Ordnungszahlen und dem Wort »година«: на 8 септември 1991 година.
+W: историја | Geschichte
+W: култура | Kultur
+W: кралство | Königreich
+W: востание | Aufstand
+W: независност | Unabhängigkeit
+W: устав | Verfassung
+W: поет | Dichter
+W: писател | Schriftsteller
+W: книжевност | Literatur
+W: просветител | Aufklärer
+W: светител | Heiliger
+W: наследство | Erbe
+W: тврдина | Festung
+W: уметност | Kunst
+S: Свети Кирил и Методиј ја создале првата словенска азбука. | Die heiligen Kyrill und Method schufen das erste slawische Alphabet.
+S: Свети Климент Охридски основал книжевна школа во Охрид. | Der heilige Klemens von Ohrid gründete in Ohrid eine Literaturschule.
+S: Илинденското востание се случило во 1903 година. | Der Ilinden-Aufstand fand 1903 statt.
+S: Македонија прогласила независност на 8 септември 1991 година. | Mazedonien erklärte am 8. September 1991 seine Unabhängigkeit.
+S: Современиот македонски јазик е стандардизиран во 1945 година. | Die moderne mazedonische Standardsprache wurde 1945 kodifiziert.
+S: Охрид е на листата на УНЕСКО. | Ohrid steht auf der UNESCO-Liste.
+S: Мајка Тереза е родена во Скопје. | Mutter Teresa wurde in Skopje geboren.
+S: Од 2019 година државата се вика Северна Македонија. | Seit 2019 heißt der Staat Nordmazedonien.
+G: Мајка Тереза е ___ во Скопје. | родена | роден | родено | Mutter Teresa wurde in Skopje geboren.
+G: Илинденското востание се ___ во 1903 година. | случило | случил | случила | Der Ilinden-Aufstand fand 1903 statt.
+G: Од 2019 година државата се ___ Северна Македонија. | вика | викам | викаш | Seit 2019 heißt der Staat Nordmazedonien.
+G: Свети Кирил и Методиј ја ___ првата словенска азбука. | создале | создал | создала | Kyrill und Method schufen das erste slawische Alphabet.
+
+@ b2_science | B2 | Wissenschaft und Technik | Наука и технологија
+N: Wissenschaftssprache bevorzugt abstrakte Nomen auf -ање/-ење/-ство/-ција: истражување (Forschung), откритие (Entdeckung), развој (Entwicklung).
+N: Verben mit »се« drücken Prozesse aus: се развива (entwickelt sich), се менува (verändert sich), се зголемува (nimmt zu).
+N: Daten sind ein Plural: податоците покажуваат (die Daten zeigen). Für Studien sagt man: според истражувањето (laut der Studie).
+N: Wichtige Formeln: Резултатите покажуваат дека … (Die Ergebnisse zeigen, dass …), Може да се заклучи дека … (Man kann schließen, dass …).
+W: наука | Wissenschaft
+W: истражување | Forschung, Studie
+W: откритие | Entdeckung
+W: експеримент | Experiment
+W: теорија | Theorie
+W: докажувам | ich beweise
+W: развој | Entwicklung
+W: иновација | Innovation
+W: дигитален | digital
+W: вештачка интелигенција | künstliche Intelligenz
+W: одржлив | nachhaltig
+W: обновлива енергија | erneuerbare Energie
+W: климатски промени | Klimawandel
+W: податоци | Daten
+W: резултат | Ergebnis
+W: анализа | Analyse
+W: научник | Wissenschaftler
+W: последица | Folge
+S: Научниците објавија нови резултати од истражувањето. | Die Wissenschaftler veröffentlichten neue Forschungsergebnisse.
+S: Климатските промени имаат сериозни последици. | Der Klimawandel hat ernste Folgen.
+S: Вештачката интелигенција брзо се развива. | Die künstliche Intelligenz entwickelt sich schnell.
+S: Треба да користиме повеќе обновлива енергија. | Wir sollten mehr erneuerbare Energie nutzen.
+S: Податоците покажуваат дека температурите растат. | Die Daten zeigen, dass die Temperaturen steigen.
+S: Тој докажа дека теоријата е точна. | Er bewies, dass die Theorie stimmt.
+S: Одржливиот развој е цел на многу држави. | Nachhaltige Entwicklung ist das Ziel vieler Staaten.
+S: Дигиталната технологија ни го менува животот. | Die digitale Technologie verändert unser Leben.
+G: Климатските промени ___ сериозни последици. | имаат | има | имам | Der Klimawandel hat ernste Folgen.
+G: Податоците покажуваат ___ температурите растат. | дека | дали | иако | Die Daten zeigen, dass die Temperaturen steigen.
+G: Вештачката интелигенција брзо се ___. | развива | развивам | развиваш | Die künstliche Intelligenz entwickelt sich schnell.
+G: Тој ___ дека теоријата е точна. | докажа | докажав | докажавме | Er bewies, dass die Theorie stimmt.
+
+@ b2_opinion | B2 | Meinung äußern und Redewendungen | Мислење и изрази
+N: Meinung äußern: Според мене … / Мислам дека … / Сметам дека … (ich halte es für …) / Ми се чини дека … (mir scheint …). Zustimmen: Се согласувам, Точно е, Имаш право. Ablehnen: Не се согласувам, Не мислам така.
+N: Argumentieren: прво (erstens), второ (zweitens), на пример (zum Beispiel), со други зборови (mit anderen Worten), на крајот (am Ende), затоа (deshalb).
+N: Sprichwörter (пословици) sind beliebt: Кој рано рани, две среќи граби (wörtlich: Wer früh aufsteht, packt zwei Glücke). – Тивка вода брег рони (Stille Wasser sind tief). – Една ластовица пролет не прави (Eine Schwalbe macht noch keinen Sommer).
+N: Du hast das Ende des Lernpfads erreicht. B2 bedeutet: Du verstehst Texte zu vertrauten Themen und kannst dich spontan unterhalten. Lies Nachrichten, höre Radio und sprich mit Muttersprachlern – so festigst du, was du hier gelernt hast.
+W: според мене | meiner Meinung nach
+W: мислам дека | ich denke, dass
+W: се согласувам | ich stimme zu
+W: не се согласувам | ich stimme nicht zu
+W: на пример | zum Beispiel
+W: со други зборови | mit anderen Worten
+W: на крајот | am Ende
+W: предност | Vorteil
+W: недостаток | Nachteil
+W: аргумент | Argument
+W: заклучок | Schlussfolgerung
+W: мислење | Meinung
+W: расправа | Diskussion
+W: пословица | Sprichwort
+W: впрочем | übrigens
+S: Според мене, ова е добра идеја. | Meiner Meinung nach ist das eine gute Idee.
+S: Мислам дека имаш право. | Ich denke, dass du recht hast.
+S: Не се согласувам со тебе. | Ich stimme dir nicht zu.
+S: На пример, можеме да патуваме со воз. | Zum Beispiel können wir mit dem Zug reisen.
+S: Со други зборови, не сакаш да дојдеш. | Mit anderen Worten: Du willst nicht kommen.
+S: Кој рано рани, две среќи граби. | Der frühe Vogel fängt den Wurm.
+S: Тивка вода брег рони. | Stille Wasser sind tief.
+S: Една ластовица пролет не прави. | Eine Schwalbe macht noch keinen Sommer.
+G: ___ мене, ова е добра идеја. | Според | Покрај | Освен | Meiner Meinung nach ist das eine gute Idee.
+G: Не се ___ со тебе. | согласувам | согласуваш | согласува | Ich stimme dir nicht zu.
+G: Мислам ___ имаш право. | дека | дали | иако | Ich denke, dass du recht hast.
+G: Кој рано ___, две среќи граби. | рани | рануваш | раниме | Wer früh aufsteht, packt zwei Glücke.

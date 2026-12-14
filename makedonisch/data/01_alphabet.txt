@@ -1,0 +1,88 @@
+# Alphabet units (A1). Letters are taught in groups; the words use mostly letters that are already known.
+
+@ azbuka1 | A1 | Azbuka 1 · Vertraute Buchstaben | Азбука 1 | alpha
+L: А Е К М О Т
+N: Das mazedonische Alphabet (Азбука) hat 31 Buchstaben. Jeder Buchstabe steht immer für denselben Laut: Man spricht, wie man schreibt. Es gibt keine stummen Buchstaben.
+N: Diese sechs Buchstaben sehen aus wie lateinische und klingen auch fast so: А (a), Е (e), К (k), М (m), О (o), Т (t).
+N: Die Betonung liegt im Mazedonischen meist auf der drittletzten Silbe (bei zweisilbigen Wörtern auf der ersten): ма-ма, те-ма.
+N: Tipp: Schreibe jeden Buchstaben in der Lektion »Buchstaben schreiben« mit dem Finger nach. Das Auge lernt mit der Hand.
+W: мама | Mama
+W: тато | Papa
+W: око | Auge
+W: ако | wenn, falls
+W: ама | aber
+W: тема | Thema
+W: кат | Stockwerk
+W: ток | Strömung, Verlauf (Strom = струја)
+W: кома | Koma
+
+@ azbuka2 | A1 | Azbuka 2 · Falsche Freunde | Азбука 2 | alpha
+L: В Н Р У Х П С
+N: Vorsicht: Diese sieben Buchstaben sehen aus wie lateinische, werden aber anders gesprochen!
+N: В = v/w (wie in »Wasser«), Н = n, Р = r (kräftig gerollt), У = u, Х = ch (wie in »Bach«), П = p, С = s (stimmlos, wie in »Haus«).
+N: Merke: Das »н« ist kein »h«, das »р« ist kein »p«, das »с« ist kein »c«, das »у« ist kein »y«.
+W: нос | Nase
+W: сок | Saft
+W: сон | Schlaf, Traum
+W: море | Meer
+W: рака | Hand, Arm
+W: стар | alt
+W: тука | hier
+W: сакам | ich will, ich mag, ich liebe
+W: метро | U-Bahn
+W: ветер | Wind
+W: сам | allein
+
+@ azbuka3 | A1 | Azbuka 3 · Neue Formen | Азбука 3 | alpha
+L: Б Г Д З И Л Ф Ц
+N: Diese acht Buchstaben sind neu, ihre Laute kennst du aber aus dem Deutschen: Б (b), Г (g), Д (d), З (stimmhaftes s wie in »Sonne«), И (i), Л (l), Ф (f), Ц (z wie in »Zahn«).
+N: Eselsbrücken: Г sieht aus wie ein umgedrehtes L. Д wie ein Zelt mit kleinen Füßen. Л wie ein Dach (Λ) mit Haken. И wie ein gespiegeltes N. Ц hat einen kleinen Schwanz.
+N: Wichtig: З ist ein weiches s (wie in »Rose«), nicht »z«. Das deutsche »z« schreibt man mit Ц.
+W: брат | Bruder
+W: град | Stadt
+W: ден | Tag
+W: дом | Haus, Heim
+W: вода | Wasser
+W: лето | Sommer
+W: зима | Winter
+W: игра | Spiel
+W: цена | Preis
+W: лице | Gesicht
+W: цвет | Blume, Blüte
+W: добар | gut
+W: голем | groß
+W: филм | Film
+
+@ azbuka4 | A1 | Azbuka 4 · Zischlaute | Азбука 4 | alpha
+L: Ж Ш Ч Џ Ј
+N: Die Zischlaute: Ж (stimmhaftes sch wie in »Garage«), Ш (sch wie in »Schule«), Ч (tsch wie in »Matsch«), Џ (dsch wie in »Dschungel«).
+N: Ј ist wie das deutsche »j« in »Jahr«. Es kommt sehr oft vor, auch als zweiter Teil von Lauten: ја (ja), је (je), ју (ju).
+N: Auch hier hilft ein Bild: Ж ist ein Käfer mit sechs Beinen, Ш hat drei Striche und einen Boden, Ч sieht aus wie ein Stuhl, und Џ ist ein Ц mit einem Strich in der Mitte.
+W: жена | Frau
+W: шише | Flasche
+W: чај | Tee
+W: џеб | Tasche (Hosentasche)
+W: јазик | Sprache, Zunge
+W: чаша | Glas, Tasse
+W: нож | Messer
+W: шума | Wald
+W: џамија | Moschee
+W: чекор | Schritt
+W: јајце | Ei
+
+@ azbuka5 | A1 | Azbuka 5 · Besonderheiten | Азбука 5 | alpha
+L: Ѓ Ќ Ѕ Љ Њ
+N: Diese fünf Buchstaben gibt es nur im Mazedonischen (und teils im Serbischen). Sie machen die Schrift unverwechselbar.
+N: Ѓ (gj, weich wie in »Gjorgji«), Ќ (kj, weich, ähnlich »tj«), Ѕ (dz, stimmhaftes »ds«), Љ (lj, wie in »Familie«), Њ (nj, wie in »Cognac«).
+N: Ѓ und Ќ sehen aus wie Г und К mit einem Akzent. Љ und Њ sind Л und Н mit einem weichen Zeichen (ь) daneben.
+N: Damit kennst du alle 31 Buchstaben. In der Alphabet-Tabelle (Üben) kannst du sie jederzeit nachschlagen.
+W: ќерка | Tochter
+W: ќебе | Decke
+W: ѕид | Wand, Mauer
+W: ѕвезда | Stern
+W: ѕвоно | Glocke
+W: љубов | Liebe
+W: њива | Feld, Acker
+W: коњ | Pferd
+W: ѓубре | Müll
+W: ѓумбир | Ingwer

@@ -1,0 +1,378 @@
+@ b1_work | B1 | Arbeit und Beruf | Работа и професија
+N: Berufe haben eine männliche und eine weibliche Form: учител – учителка, лекар – лекарка, колега – колешка, инженер – инженерка. Die Frauenform endet meist auf -ка.
+N: »По професија« heißt »von Beruf«; »работам како …« heißt »ich arbeite als …«: Работам како програмер. Nach der Dauer fragt man mit »колку време« und antwortet mit »веќе« + Präsens: Барам работа веќе три месеци (ich suche seit drei Monaten Arbeit).
+N: In Bewerbungen schreibt man »Почитуван/Почитувана …« (Sehr geehrter/geehrte …) und endet mit »Со почит« (Mit freundlichen Grüßen).
+W: професија | Beruf
+W: шеф | Chef
+W: колега | Kollege
+W: фирма | Firma
+W: плата | Gehalt
+W: договор | Vertrag
+W: состанок | Besprechung
+W: канцеларија | Büro
+W: интервју | Vorstellungsgespräch
+W: искуство | Erfahrung
+W: учител | Lehrer
+W: инженер | Ingenieur
+W: возач | Fahrer
+W: готвач | Koch
+W: адвокат | Anwalt
+W: работник | Arbeiter
+W: невработен | arbeitslos
+W: барам | ich suche
+S: Јас сум инженер и работам во голема фирма. | Ich bin Ingenieur und arbeite in einer großen Firma.
+S: Што работиш по професија? | Was bist du von Beruf?
+S: Утре имам состанок со шефот. | Morgen habe ich eine Besprechung mit dem Chef.
+S: Платата е добра, но работата е напорна. | Das Gehalt ist gut, aber die Arbeit ist anstrengend.
+S: Барам нова работа веќе три месеци. | Ich suche seit drei Monaten eine neue Arbeit.
+S: Имам десет години искуство. | Ich habe zehn Jahre Erfahrung.
+S: Мојата колешка работи во канцеларија. | Meine Kollegin arbeitet in einem Büro.
+S: Го потпишав договорот вчера. | Ich habe den Vertrag gestern unterschrieben.
+G: Што ___ ти по професија? | работиш | работам | работи | Was bist du von Beruf?
+G: Утре имам состанок ___ шефот. | со | во | од | Morgen habe ich eine Besprechung mit dem Chef.
+G: Платата е добра, ___ работата е напорна. | но | дали | кога | Das Gehalt ist gut, aber die Arbeit ist anstrengend.
+G: Мојата ___ работи во канцеларија. | колешка | колега | колеги | Meine Kollegin arbeitet im Büro.
+
+@ b1_imperfect | B1 | Vergangenheit: Imperfekt und Perfekt | Минато време 2
+N: Das Imperfekt beschreibt Gewohnheiten, Dauer und Hintergrund in der Vergangenheit (»ich spielte immer«, »ich war gerade dabei«). Endungen: -в, -ше, -ше, -вме, -вте, -а: читав, читаше, читаше, читавме, читавте, читаа.
+N: Der Aorist nennt dagegen ein einzelnes, abgeschlossenes Ereignis: Додека читав (Dauer, Imperfekt), заспав (Ereignis, Aorist). Beide Formen zusammen erzählen eine Geschichte.
+N: Das Perfekt bildet man mit »сум« und dem l-Partizip: сум бил (ich bin gewesen), сум видел (ich habe gesehen). Es drückt aus, dass die Handlung für die Gegenwart wichtig ist: Сум бил во Охрид три пати.
+N: Die Formen von »сум« im Imperfekt: бев, беше, беше, бевме, бевте, беа.
+W: порано | früher
+W: тогаш | damals
+W: додека | während
+W: детство | Kindheit
+W: спомен | Erinnerung
+W: навика | Gewohnheit
+W: бев | ich war
+W: имав | ich hatte
+W: живеев | ich lebte
+W: играв | ich spielte (oft)
+W: читав | ich las (oft)
+W: работев | ich arbeitete (damals)
+W: одев | ich ging (regelmäßig)
+W: гледав | ich sah (zu)
+W: кога | als, wann
+W: едно време | einst, früher einmal
+S: Кога бев мал, живеев во село. | Als ich klein war, lebte ich in einem Dorf.
+S: Секое лето одевме кај баба. | Jeden Sommer gingen wir zur Oma.
+S: Додека читав, заспав. | Während ich las, schlief ich ein.
+S: Вчера врнеше цел ден. | Gestern regnete es den ganzen Tag.
+S: Порано имав повеќе време. | Früher hatte ich mehr Zeit.
+S: Тогаш не постоеше интернет. | Damals gab es kein Internet.
+S: Сум бил во Охрид три пати. | Ich bin dreimal in Ohrid gewesen.
+S: Играв фудбал секој ден. | Ich spielte jeden Tag Fußball.
+G: Кога ___ мал, живеев во село. | бев | сум | ќе бидам | Als ich klein war, lebte ich in einem Dorf.
+G: Кога бевме мали, секое лето ___ кај баба. | одевме | одиме | ќе одиме | Als wir klein waren, gingen wir jeden Sommer zur Oma.
+G: Додека ___, заспав. | читав | читам | ќе читам | Während ich las, schlief ich ein.
+G: Порано ___ повеќе време. | имав | имам | ќе имам | Früher hatte ich mehr Zeit.
+
+@ b1_modal | B1 | Wünsche, Pflichten, Möglichkeiten | Желби и обврски
+N: Der Infinitiv fehlt im Mazedonischen. Stattdessen steht »да« + Präsens: Морам да учам, Можам да дојдам, Сакам да пеам. Die Person stimmt in beiden Verben überein: Ти мораш да учиш.
+N: Die Verneinung steht beim ersten Verb: Не можам да дојдам (ich kann nicht kommen). Fragen bildet man mit »ли«: Можеш ли да ми помогнеш?
+N: Unpersönliche Ausdrücke: Треба да … (man muss / man sollte), Мора да … (es muss), Може да … (man kann / es ist möglich), Не смее да … (man darf nicht).
+N: Nach »успевам да« steht oft das vollendete Verb (помогнам), nach »почнувам, продолжувам, престанувам да« das unvollendete (помагам).
+W: морам | ich muss
+W: треба | man muss, man sollte
+W: смеам | ich darf, ich wage
+W: се обидувам | ich versuche
+W: успевам | es gelingt mir
+W: почнувам | ich beginne
+W: продолжувам | ich fahre fort
+W: престанувам | ich höre auf
+W: помагам | ich helfe
+W: дозволено | erlaubt
+W: забрането | verboten
+W: обврска | Pflicht
+W: желба | Wunsch
+W: можност | Möglichkeit
+W: секако | auf jeden Fall, natürlich
+S: Морам да учам повеќе. | Ich muss mehr lernen.
+S: Можеш ли да ми помогнеш? | Kannst du mir helfen?
+S: Не знам да пливам. | Ich kann nicht schwimmen.
+S: Сакам да научам македонски. | Ich will Mazedonisch lernen.
+S: Треба да се јавиме на лекарот. | Wir müssen den Arzt anrufen.
+S: Се обидувам да зборувам побавно. | Ich versuche, langsamer zu sprechen.
+S: Овде е забрането пушењето. | Hier ist Rauchen verboten.
+S: Почнав да работам во септември. | Ich habe im September angefangen zu arbeiten.
+G: Морам ___ учам повеќе. | да | ќе | би | Ich muss mehr lernen.
+G: Можеш ли да ми ___? | помогнеш | помогнам | помогне | Kannst du mir helfen?
+G: Не ___ да пливам. | знам | знаат | знаеш | Ich kann nicht schwimmen.
+G: Тој сака да ___. | дојде | дојдам | дојдеш | Er will kommen.
+
+@ b1_school | B1 | Bildung und Schule | Образование
+N: Schulsystem: основно училиште (Grundschule, neun Jahre), средно училиште (Gymnasium oder Berufsschule, vier Jahre), дипломски студии (Universität). Der Abschluss der Oberstufe heißt »матура«.
+N: Noten: An der Schule gibt es Noten von 1 bis 5 (5 ist die beste), an Universitäten von 5 bis 10 (10 ist die beste, 5 bedeutet nicht bestanden).
+N: Prüfungswortschatz: полагам (ich lege ab), положив (ich habe bestanden), паднав (ich bin durchgefallen). »Запишувам се« ist reflexiv: ich melde mich an.
+W: универзитет | Universität
+W: факултет | Fakultät
+W: студент | Student
+W: ученик | Schüler
+W: наставник | Lehrer (Schule)
+W: предавање | Vorlesung
+W: испит | Prüfung
+W: оценка | Note
+W: предмет | Fach
+W: диплома | Abschluss, Diplom
+W: домашна задача | Hausaufgabe
+W: библиотека | Bibliothek
+W: курс | Kurs
+W: стипендија | Stipendium
+W: полагам | ich lege ab (Prüfung)
+W: паѓам | ich falle durch
+W: запишувам се | ich melde mich an
+W: дипломирам | ich schließe das Studium ab
+S: Студирам право на универзитетот во Скопје. | Ich studiere Jura an der Universität in Skopje.
+S: Утре полагам важен испит. | Morgen lege ich eine wichtige Prüfung ab.
+S: Добив одлична оценка. | Ich habe eine ausgezeichnete Note bekommen.
+S: Предавањето почнува во осум. | Die Vorlesung beginnt um acht.
+S: Го завршив средното училиште пред пет години. | Ich habe vor fünf Jahren die Oberschule abgeschlossen.
+S: Имам многу домашна задача. | Ich habe viele Hausaufgaben.
+S: Се запишав на курс по македонски јазик. | Ich habe mich für einen Mazedonischkurs angemeldet.
+S: Библиотеката е отворена до шест. | Die Bibliothek ist bis sechs geöffnet.
+G: Утре ___ испит. | полагам | полагав | полагаше | Morgen lege ich eine Prüfung ab.
+G: Предавањето ___ во осум. | почнува | почнувам | почнуваш | Die Vorlesung beginnt um acht.
+G: Добив ___ оценка. | добра | добар | добро | Ich habe eine gute Note bekommen.
+G: Го ___ училиштето пред пет години. | завршив | завршувам | ќе завршам | Ich habe die Schule vor fünf Jahren beendet.
+
+@ b1_orient | B1 | Orientierung und Behörden | Во градот и на шалтер
+N: Wegbeschreibung im Imperativ (Höflichkeitsform): Одете (gehen Sie), Свртете (biegen Sie ab), Продолжете (gehen Sie weiter), Поминете (gehen Sie vorbei). Singular: оди, сврти, продолжи; Plural/höflich: одете, свртете, продолжете.
+N: »Како да стигнам до …?« heißt wörtlich »Wie soll ich bis … gelangen?«, eine typische да-Konstruktion. Höflicher: »Извинете, можете ли да ми кажете каде е …?«
+N: Behörden: Für Meldeangelegenheiten ist die Gemeinde (општина) zuständig. Den Personalausweis nennt man »лична карта«.
+W: лево | links
+W: десно | rechts
+W: право | geradeaus
+W: раскрсница | Kreuzung
+W: семафор | Ampel
+W: пешачки премин | Zebrastreifen
+W: општина | Gemeinde, Rathaus
+W: полиција | Polizei
+W: документ | Dokument
+W: формулар | Formular
+W: шалтер | Schalter
+W: потпис | Unterschrift
+W: печат | Stempel
+W: лична карта | Personalausweis
+W: адреса | Adresse
+W: се снајдувам | ich finde mich zurecht
+S: Извинете, како да стигнам до станицата? | Entschuldigung, wie komme ich zum Bahnhof?
+S: Одете право, па свртете лево. | Gehen Sie geradeaus, dann biegen Sie links ab.
+S: На раскрсницата свртете десно. | An der Kreuzung biegen Sie rechts ab.
+S: Општината е блиску до плоштадот. | Das Rathaus liegt in der Nähe des Platzes.
+S: Треба да пополнам формулар. | Ich muss ein Formular ausfüllen.
+S: Дали ми треба лична карта? | Brauche ich einen Personalausweis?
+S: Овде треба потпис и печат. | Hier braucht man Unterschrift und Stempel.
+S: Мојата адреса е улица Македонија број десет. | Meine Adresse ist Makedonija-Straße Nummer zehn.
+G: Како ___ стигнам до станицата? | да | ќе | ли | Wie komme ich zum Bahnhof?
+G: Треба ___ пополнам формулар. | да | ќе | ли | Ich muss ein Formular ausfüllen.
+G: ___ ми треба лична карта? | Дали | Која | Каде | Brauche ich einen Personalausweis?
+G: На раскрсницата ___ десно. | свртете | свртам | сврти | An der Kreuzung biegen Sie rechts ab.
+
+@ b1_nature | B1 | Natur und Umwelt | Природа и околина
+N: Nordmazedonien hat eine reiche Natur: der Ohridsee (UNESCO-Welterbe, einer der ältesten Seen Europas), der Prespasee, das Šar-Gebirge, der Nationalpark Mavrovo, die Matka-Schlucht und der Vardar, der längste Fluss des Landes.
+N: Komparativ mit по-, Superlativ mit нај-: стар – постар – најстар; голем – поголем – најголем; убав – поубав – најубав. Vergleich mit »од«: Охрид е постар од Скопје.
+N: Das Mazedonische hat keine Fälle. Den Genitiv ersetzt man durch »на«: заштита на природата (der Schutz der Natur), ликот на езерото (die Ufer des Sees).
+W: природа | Natur
+W: река | Fluss
+W: езеро | See
+W: дрво | Baum
+W: цвеќе | Blume
+W: животно | Tier
+W: воздух | Luft
+W: загадување | Verschmutzung
+W: отпад | Müll, Abfall
+W: рециклирање | Recycling
+W: енергија | Energie
+W: клима | Klima
+W: пожар | Brand
+W: поплава | Überschwemmung
+W: национален парк | Nationalpark
+W: пештера | Höhle
+W: водопад | Wasserfall
+W: заштита | Schutz
+S: Охридското Езеро е едно од најстарите езера во Европа. | Der Ohridsee ist einer der ältesten Seen Europas.
+S: Реката Вардар минува низ Скопје. | Der Fluss Vardar fließt durch Skopje.
+S: Воздухот во градот е загаден. | Die Luft in der Stadt ist verschmutzt.
+S: Треба да го рециклираме отпадот. | Wir sollten den Müll recyceln.
+S: Во планините има многу диви животни. | In den Bergen gibt es viele wilde Tiere.
+S: Кањонот Матка е близу до Скопје. | Die Matka-Schlucht liegt nahe bei Skopje.
+S: Заштитата на природата е важна. | Der Naturschutz ist wichtig.
+S: Минатата зима имаше многу снег. | Letzten Winter gab es viel Schnee.
+G: Реката Вардар минува ___ Скопје. | низ | во | кон | Der Vardar fließt durch Skopje.
+G: Воздухот е ___. | загаден | загадена | загадено | Die Luft ist verschmutzt.
+G: Заштитата ___ природата е важна. | на | од | за | Der Schutz der Natur ist wichtig.
+G: Охрид е ___ од Скопје. | постар | стар | најстар | Ohrid ist älter als Skopje.
+
+@ b1_holiday | B1 | Urlaub und Erlebnisse | Одмор и доживувања
+N: Beim Erzählen von Urlaub nimmt man meist den Aorist für Ereignisse (посетивме, направив) und das Imperfekt für Beschreibungen (хотелот беше мал, сонцето сјаеше).
+N: Steigerung: многу (sehr), премногу (zu), доста (ziemlich), малку (ein wenig): доста скапо = ziemlich teuer.
+N: Sehenswertes: Охрид (Samuels Festung, Kirche des heiligen Johannes in Kaneo), Битола (Širok Sokak), Скопје (Steinerne Brücke), Струга, Маврово.
+W: плажа | Strand
+W: хотел | Hotel
+W: резервирам | ich reserviere
+W: сувенир | Souvenir
+W: знаменитост | Sehenswürdigkeit
+W: фотографија | Foto
+W: прекрасен | wunderschön
+W: незаборавен | unvergesslich
+W: гостин | Gast
+W: водич | Reiseführer
+W: ранец | Rucksack
+W: кампување | Camping
+W: палатка | Zelt
+W: остров | Insel
+W: брод | Schiff
+W: уживам | ich genieße
+W: посетувам | ich besuche
+W: се опуштам | ich entspanne mich
+S: Минатото лето бевме на одмор во Охрид. | Letzten Sommer waren wir in Ohrid im Urlaub.
+S: Хотелот беше мал, но многу чист. | Das Hotel war klein, aber sehr sauber.
+S: Ги посетивме сите знаменитости. | Wir haben alle Sehenswürdigkeiten besucht.
+S: Направив многу фотографии. | Ich habe viele Fotos gemacht.
+S: Уживавме на плажа цел ден. | Wir genossen den ganzen Tag am Strand.
+S: Храната беше прекрасна. | Das Essen war wunderbar.
+S: Сакам пак да се вратам. | Ich möchte wieder zurückkehren.
+S: Тоа беше незаборавно искуство. | Das war ein unvergessliches Erlebnis.
+G: Минатото лето ___ на одмор. | бевме | сме | ќе бидеме | Letzten Sommer waren wir im Urlaub.
+G: Вчера хотелот ___ мал. | беше | е | ќе биде | Gestern war das Hotel klein.
+G: Направив многу ___. | фотографии | фотографија | фотографијата | Ich habe viele Fotos gemacht.
+G: Храната ___ прекрасна. | беше | бевме | бев | Das Essen war wunderbar.
+
+@ b1_feasts | B1 | Feste und Traditionen | Празници и традиции
+N: Die meisten orthodoxen Christen in Nordmazedonien feiern Weihnachten (Божиќ) am 7. Januar und Ostern (Велигден) nach dem julianischen Kalender. Muslimische Mazedonier feiern Bajram (Рамазан Бајрам, Курбан Бајрам).
+N: Nationalfeiertage: 2. August (Илинден, an den Aufstand von 1903) und 8. September (Tag der Unabhängigkeit, 1991).
+N: Das Oro (оро) ist ein traditioneller Reigentanz. Bei Hochzeiten tanzt man ihn gemeinsam im Kreis, oft mit Zurna und Tapan.
+N: Glückwünsche: Честито! (Gratuliere!), Среќен/Среќна/Среќно … (Frohes …), На многу години! (Auf viele Jahre!). Die Adjektive richten sich nach dem Nomen: Честит роденден, Среќна Нова Година.
+W: празник | Feiertag, Fest
+W: Нова Година | Neujahr
+W: Велигден | Ostern
+W: Божиќ | Weihnachten
+W: свадба | Hochzeit
+W: честитам | ich gratuliere
+W: обичај | Brauch
+W: традиција | Tradition
+W: оро | Volkstanz (Oro)
+W: народна носија | Tracht
+W: манастир | Kloster
+W: свеќа | Kerze
+W: гости | Gäste
+W: среќен | glücklich, froh
+W: Илинден | Ilinden (2. August)
+W: чествувам | ich feiere, ich ehre
+S: Честит роденден! | Alles Gute zum Geburtstag!
+S: Среќен Божиќ и Нова Година! | Frohe Weihnachten und ein gutes neues Jahr!
+S: Македонците го слават Божиќ на седми јануари. | Die Mazedonier feiern Weihnachten am siebten Januar.
+S: На свадбата играме оро. | Auf der Hochzeit tanzen wir Oro.
+S: Илинден е државен празник на втори август. | Ilinden ist ein Staatsfeiertag am zweiten August.
+S: Бабата пече леб за празникот. | Die Oma backt Brot für das Fest.
+S: Гостите стигнаа навечер. | Die Gäste kamen am Abend an.
+S: Христос воскресна! Навистина воскресна! | Christus ist auferstanden! Wahrhaftig auferstanden!
+G: ___ роденден! | Честит | Честита | Честито | Alles Gute zum Geburtstag!
+G: Среќна ___ Година! | Нова | Нов | Ново | Ein glückliches neues Jahr!
+G: Македонците го ___ Божиќ на седми јануари. | слават | славам | славиш | Die Mazedonier feiern Weihnachten am siebten Januar.
+G: Ние на свадбата ___ оро. | играме | играм | играат | Wir tanzen auf der Hochzeit Oro.
+
+@ b1_cond | B1 | Bedingungen und Konditional | Услови и претпоставки
+N: Reale Bedingung: ако + Präsens/Futur: Ако врне, ќе останам дома. Zeitliches »wenn« in der Zukunft: кога ќе + Präsens: Кога ќе дојдеш, ќе ти покажам.
+N: Irreale Bedingung: да + Imperfekt, би + l-Partizip: Да имав пари, би патувал (Wenn ich Geld hätte, würde ich reisen). »Би« ist unveränderlich; das l-Partizip richtet sich nach dem Geschlecht: би сакал (m.), би сакала (f.), би сакале (Pl.).
+N: Höfliche Bitte: Би сакал/сакала … (Ich hätte gern …). – Би можеле ли да ми помогнете? (Könnten Sie mir helfen?)
+N: Gegensatz und Folge: инаку (sonst), освен (außer), па (also, und dann), значи (das heißt).
+W: би | würde (Konditionalpartikel)
+W: инаку | sonst
+W: освен | außer
+W: затоа што | weil
+W: па | also, dann
+W: значи | das heißt
+W: кога ќе | wenn (zeitlich, Zukunft)
+W: веројатно | wahrscheinlich
+W: дури | sogar, bis
+W: барем | wenigstens
+W: претпоставувам | ich nehme an
+W: условие | Bedingung
+W: претпоставка | Annahme
+S: Ако врне, ќе останам дома. | Wenn es regnet, bleibe ich zu Hause.
+S: Би сакал едно кафе, ве молам. | Ich hätte gern einen Kaffee, bitte.
+S: Да имав повеќе пари, би патувал. | Wenn ich mehr Geld hätte, würde ich reisen.
+S: Кога ќе дојдеш, ќе ти покажам. | Wenn du kommst, zeige ich es dir.
+S: Побрзај, инаку ќе задоцниме. | Beeil dich, sonst kommen wir zu spät.
+S: Дојдов затоа што ми недостасуваше. | Ich kam, weil du mir gefehlt hast.
+S: Сите дојдоа освен Марко. | Alle kamen außer Marko.
+S: Веројатно ќе дојде подоцна. | Er kommt wahrscheinlich später.
+G: ___ врне, ќе останам дома. | Ако | Затоа | Освен | Wenn es regnet, bleibe ich zu Hause.
+G: Би ___ едно кафе. | сакал | сакам | сакаш | Ich hätte gern einen Kaffee.
+G: Побрзај, ___ ќе задоцниме. | инаку | освен | значи | Beeil dich, sonst kommen wir zu spät.
+G: Да ___ повеќе пари, би патувал. | имав | имам | ќе имам | Wenn ich mehr Geld hätte, würde ich reisen.
+
+@ b1_media | B1 | Medien und Technik | Медиуми и технологија
+N: Moderne Wörter sind oft international: интернет, компјутер, апликација. Verben dazu bildet man mit -ам oder -увам: симнувам (herunterladen), пребарувам (durchsuchen), праќам (senden).
+N: Mit kurzen Pronomen verdoppelt man das Objekt: »Му ја пратив пораката« (ich schickte ihm die Nachricht) – му (ihm), ја (sie). Diese Verdopplung ist im Mazedonischen normal.
+N: »По« bedeutet »per, mit«: по е-пошта (per E-Mail), по телефон (telefonisch).
+W: интернет | Internet
+W: компјутер | Computer
+W: телефон | Telefon
+W: порака | Nachricht
+W: е-пошта | E-Mail
+W: апликација | App
+W: вести | Nachrichten
+W: весник | Zeitung
+W: телевизија | Fernsehen
+W: реклама | Werbung
+W: социјална мрежа | soziales Netzwerk
+W: лозинка | Passwort
+W: екран | Bildschirm
+W: батерија | Batterie, Akku
+W: полнач | Ladegerät
+W: видео | Video
+W: праќам | ich sende
+W: добивам | ich erhalte
+W: се јавувам | ich rufe an, ich melde mich
+W: пребарувам | ich suche (im Internet)
+W: симнувам | ich lade herunter
+S: Ти пратив порака, но не одговори. | Ich habe dir eine Nachricht geschickt, aber du hast nicht geantwortet.
+S: Ја заборавив лозинката. | Ich habe das Passwort vergessen.
+S: Телефонот ми е без батерија. | Mein Handy hat keinen Akku mehr.
+S: Ги читам вестите на интернет. | Ich lese die Nachrichten im Internet.
+S: Дали имаш полнач за телефон? | Hast du ein Ladegerät für das Handy?
+S: Јавете ми се утре по е-пошта. | Melden Sie sich morgen per E-Mail bei mir.
+S: Симнав нова апликација. | Ich habe eine neue App heruntergeladen.
+S: Рекламите ме нервираат. | Die Werbung nervt mich.
+G: Ја ___ лозинката. | заборавив | заборавам | ќе заборавам | Ich habe das Passwort vergessen.
+G: Ги читам ___ на интернет. | вестите | вест | вестата | Ich lese die Nachrichten im Internet.
+G: Телефонот ми е ___ батерија. | без | со | од | Mein Handy hat keinen Akku.
+G: Му ___ пораката вчера. | ја пратив | ги пратив | го пратив | Ich habe ihm die Nachricht gestern geschickt.
+
+@ b1_feelings | B1 | Gefühle und Beziehungen | Чувства и односи
+N: Gefühle drückt man oft mit kurzen Pronomen aus: Ми е мило (es freut mich), Ми е жал (es tut mir leid), Ме е страв (ich habe Angst), Ми недостасуваш (du fehlst mir). Das Gefühl ist grammatisch das Subjekt, die Person steht im Dativ oder Akkusativ.
+N: Reflexive Gefühlsverben: се радувам (ich freue mich), се плашам (ich fürchte mich), се лутам (ich ärgere mich). Stolz sein auf: горд на. Angst haben vor: страв од.
+N: Adjektive richten sich nach dem Geschlecht: Bei Frauen endet das Adjektiv auf -а: среќна, тажна, лута, вљубена.
+N: Wichtige Floskeln: Ми е жал (es tut mir leid), Не се секирај (mach dir keine Sorgen), Среќно! (viel Glück), Јас сум со тебе (ich bin bei dir).
+W: радосен | froh
+W: тажен | traurig
+W: лут | wütend
+W: исплашен | verängstigt
+W: изненаден | überrascht
+W: вљубен | verliebt
+W: горд | stolz
+W: засрамен | beschämt
+W: загрижен | besorgt
+W: нервозен | nervös
+W: расположение | Stimmung
+W: чувство | Gefühl
+W: страв | Angst
+W: радост | Freude
+W: пријателство | Freundschaft
+W: се радувам | ich freue mich
+W: се плашам | ich fürchte mich
+W: се лутам | ich ärgere mich
+S: Многу сум среќна денес. | Ich bin heute sehr glücklich.
+S: Тој е тажен затоа што ја загуби работата. | Er ist traurig, weil er seine Arbeit verloren hat.
+S: Се радувам што ќе те видам. | Ich freue mich, dich zu sehen.
+S: Ме е страв од височини. | Ich habe Angst vor Höhen.
+S: Таа е вљубена во него. | Sie ist in ihn verliebt.
+S: Горд сум на тебе. | Ich bin stolz auf dich.
+S: Ми недостасуваш. | Ich vermisse dich.
+S: Не ми се лути, те молам. | Sei mir nicht böse, bitte.
+G: Таа е ___ во него. | вљубена | вљубен | вљубено | Sie ist in ihn verliebt.
+G: Горд сум ___ тебе. | на | во | од | Ich bin stolz auf dich.
+G: Ме е страв ___ височини. | од | на | за | Ich habe Angst vor Höhen.
+G: Се ___ што ќе те видам. | радувам | радуваш | радува | Ich freue mich, dich zu sehen.

@@ -1,0 +1,301 @@
+@ a1_greet | A1 | Begrüßung | Поздрави
+N: Im Mazedonischen grüßt man nach der Tageszeit: »Добро утро« am Morgen, »Добар ден« tagsüber, »Добра вечер« ab dem Abend. »Здраво« passt immer, vor allem unter Freunden.
+N: Du und Sie: »ти« ist das vertraute Du, »Вие« die Höflichkeitsform (mit großem V). »Како си?« fragt man Freunde, »Како сте?« fragt man höflich.
+N: Adjektive richten sich nach dem Geschlecht des Nomens: добар ден (m.), добра вечер (f.), добро утро (n.). Mehr dazu in der Einheit über Farben und Eigenschaften.
+W: здраво | hallo
+W: добро утро | guten Morgen
+W: добар ден | guten Tag
+W: добра вечер | guten Abend
+W: добра ноќ | gute Nacht
+W: довидување | auf Wiedersehen
+W: чао | tschüss
+W: ве молам | bitte
+W: благодарам | danke
+W: извинете | Entschuldigung
+W: да | ja
+W: не | nein
+W: како си | wie geht's dir
+W: добро сум | mir geht's gut
+W: до утре | bis morgen
+W: наздравје | Prost, zum Wohl
+S: Добро утро! Како си? | Guten Morgen! Wie geht's?
+S: Добро сум, благодарам. | Mir geht es gut, danke.
+S: Добар ден, како сте? | Guten Tag, wie geht es Ihnen?
+S: Довидување и до утре! | Auf Wiedersehen und bis morgen!
+S: Ве молам, извинете. | Bitte, entschuldigen Sie.
+S: Добра вечер и добра ноќ! | Guten Abend und gute Nacht!
+S: Здраво! Чао! | Hallo! Tschüss!
+G: ___ ден! | Добар | Добра | Добро | Guten Tag!
+G: Добра ___! | вечер | ден | утро | Guten Abend!
+G: Добро ___! | утро | вечер | ноќ | Guten Morgen!
+G: Како ___? | си | сум | е | Wie geht's dir?
+
+@ a1_intro | A1 | Sich vorstellen | Претставување
+N: Das Verb »сум« (sein): јас сум, ти си, тој/таа/тоа е, ние сме, вие сте, тие се. Es ist unregelmäßig und kommt sehr oft vor.
+N: Das Personalpronomen kann man weglassen, weil die Verbform die Person schon verrät: »Сум од Германија« reicht. Man betont es nur, wenn man einen Gegensatz meint.
+N: »Се викам« heißt wörtlich »ich rufe mich«: се викам, се викаш, се вика … So fragt man nach dem Namen: »Како се викаш?«
+N: Länder und Sprachen: Германија – германски (deutsch), Македонија – македонски. Sprachen schreibt man klein und ohne Artikel: »зборувам македонски«.
+W: јас | ich
+W: ти | du
+W: тој | er
+W: таа | sie (Singular)
+W: ние | wir
+W: вие | ihr, Sie
+W: тие | sie (Plural)
+W: име | Name, Vorname
+W: презиме | Nachname
+W: зборувам | ich spreche
+W: разбирам | ich verstehe
+W: живеам | ich wohne, ich lebe
+W: работам | ich arbeite
+W: имам | ich habe
+W: од каде | woher
+W: драго ми е | freut mich
+W: малку | wenig, ein bisschen
+W: македонски | mazedonisch
+S: Јас се викам Марко. | Ich heiße Marko.
+S: Како се викаш? | Wie heißt du?
+S: Од каде си? | Woher kommst du?
+S: Јас сум од Германија. | Ich komme aus Deutschland.
+S: Зборувам малку македонски. | Ich spreche ein bisschen Mazedonisch.
+S: Живеам во Берлин. | Ich wohne in Berlin.
+S: Драго ми е! | Freut mich!
+S: Не разбирам. | Ich verstehe nicht.
+G: Јас ___ од Германија. | сум | си | е | Ich bin aus Deutschland.
+G: Ти ___ од Македонија. | си | сум | е | Du bist aus Mazedonien.
+G: Тој ___ од Австрија. | е | сум | сме | Er ist aus Österreich.
+G: Ние ___ пријатели. | сме | сум | сте | Wir sind Freunde.
+
+@ a1_numbers | A1 | Zahlen von 0 bis 20 | Броеви
+N: Die Zahlen von 0 bis 10: нула, еден, два, три, четири, пет, шест, седум, осум, девет, десет. Mit den Fingern abzählen hilft beim Einprägen.
+N: Die Zahlen 11 bis 19 enden auf -наесет: единаесет, дванаесет, тринаесет, четиринаесет, петнаесет, шеснаесет, седумнаесет, осумнаесет, деветнаесет. Zwanzig heißt дваесет.
+N: Eins und zwei haben Geschlechtsformen: еден (m.), една (f.), едно (n.); два (m.), две (f. und n.). Ab drei sind die Formen für alle Geschlechter gleich.
+W: нула | null
+W: еден | eins (m.), ein
+W: два | zwei (m.)
+W: три | drei
+W: четири | vier
+W: пет | fünf
+W: шест | sechs
+W: седум | sieben
+W: осум | acht
+W: девет | neun
+W: десет | zehn
+W: единаесет | elf
+W: дванаесет | zwölf
+W: петнаесет | fünfzehn
+W: дваесет | zwanzig
+W: колку | wie viel, wie viele
+W: година | Jahr
+W: плус | plus
+S: Еден, два, три! | Eins, zwei, drei!
+S: Колку години имаш? | Wie alt bist du?
+S: Имам дваесет години. | Ich bin zwanzig Jahre alt.
+S: Колку е часот? | Wie spät ist es?
+S: Седум плус три е десет. | Sieben plus drei ist zehn.
+S: Имам два брата и една сестра. | Ich habe zwei Brüder und eine Schwester.
+G: Колку години ___? | имаш | си | имам | Wie alt bist du?
+G: Три плус ___ е пет. | два | три | четири | Drei plus zwei ist fünf.
+G: Пет плус пет е ___. | десет | дванаесет | девет | Fünf plus fünf ist zehn.
+G: ___ плус осум е десет. | Два | Три | Пет | Zwei plus acht ist zehn.
+
+@ a1_family | A1 | Familie | Семејство
+N: Besitz zeigt man mit мој (m.), моја (f.), мое (n.), мои (Plural): мој татко, моја мајка, мое дете, мои родители. Ebenso: твој (dein), негов (sein), нејзин (ihr), наш (unser).
+N: Bei Verwandten steht oft eine kurze Form hinter dem Nomen: »баба ми« (meine Oma), »татко ти« (dein Vater), »сестра му« (seine Schwester).
+N: Plural: брат → браќа (unregelmäßig), сестра → сестри, дете → деца, родител → родители. Feminine Wörter auf -а bilden den Plural meist mit -и.
+W: мајка | Mutter
+W: татко | Vater
+W: сестра | Schwester
+W: син | Sohn
+W: баба | Oma
+W: дедо | Opa
+W: семејство | Familie
+W: родители | Eltern
+W: дете | Kind
+W: сопруг | Ehemann
+W: сопруга | Ehefrau
+W: пријател | Freund
+W: пријателка | Freundin
+W: роднина | Verwandte, Verwandter
+W: внук | Enkel
+W: близнак | Zwilling
+S: Ова е моето семејство. | Das ist meine Familie.
+S: Мојата мајка се вика Ана. | Meine Mutter heißt Ana.
+S: Имам еден брат и една сестра. | Ich habe einen Bruder und eine Schwester.
+S: Мојот татко работи во банка. | Mein Vater arbeitet in einer Bank.
+S: Баба ми живее во Скопје. | Meine Oma lebt in Skopje.
+S: Таа има две деца. | Sie hat zwei Kinder.
+S: Тој е мој пријател. | Er ist mein Freund.
+G: Ова е ___ мајка. | моја | мој | мое | Das ist meine Mutter.
+G: Ова е ___ татко. | мој | моја | мое | Das ist mein Vater.
+G: Ова е ___ дете. | мое | мој | моја | Das ist mein Kind.
+G: Тие ___ мои родители. | се | сум | е | Das sind meine Eltern.
+
+@ a1_food | A1 | Essen und Trinken | Храна и пијалоци
+N: Wichtige Verben: јадам (ich esse), пијам (ich trinke). Sie sind etwas unregelmäßig: јадам, јадеш, јаде, јадеме, јадете, јадат – пијам, пиеш, пие, пиеме, пиете, пијат.
+N: »Сакам« heißt »ich will«, »ich mag« und »ich liebe«. Höflich bittet man mit »Би сакал/сакала …« (Ich hätte gern …): Би сакал еден чај.
+N: Hunger und Durst haben ein Adjektiv: Гладен сум (m.), Гладна сум (f.) – Жеден сум, Жедна сум. Wörtlich: »Ich bin hungrig.«
+W: леб | Brot
+W: млеко | Milch
+W: кафе | Kaffee
+W: сирење | Käse
+W: месо | Fleisch
+W: риба | Fisch
+W: салата | Salat
+W: јаболко | Apfel
+W: вино | Wein
+W: јадам | ich esse
+W: пијам | ich trinke
+W: вкусно | lecker
+W: гладен | hungrig
+W: жеден | durstig
+W: компир | Kartoffel
+W: шеќер | Zucker
+S: Јадам леб и сирење. | Ich esse Brot und Käse.
+S: Тој пие кафе. | Er trinkt Kaffee.
+S: Сакам чај без шеќер. | Ich möchte Tee ohne Zucker.
+S: Што сакаш? Вода или сок? | Was möchtest du? Wasser oder Saft?
+S: Гладен сум. | Ich habe Hunger.
+S: Жедна сум. | Ich habe Durst.
+S: Многу е вкусно! | Das ist sehr lecker!
+S: Таа не јаде месо. | Sie isst kein Fleisch.
+G: Јас ___ вода. | пијам | пие | пиеш | Ich trinke Wasser.
+G: Ти ___ леб. | јадеш | јадам | јаде | Du isst Brot.
+G: Тој ___ кафе. | пие | пијам | пиеме | Er trinkt Kaffee.
+G: Ние ___ риба. | јадеме | јадам | јадат | Wir essen Fisch.
+
+@ a1_colors | A1 | Farben und Eigenschaften | Бои и својства
+N: Adjektive richten sich nach dem Nomen: maskulin ohne Endung (голем), feminin auf -а (голема), neutral auf -о (големо), Plural auf -и (големи). Beispiel: голем стан, голема куќа, големо дете, големи деца.
+N: Der bestimmte Artikel hängt am Ende des Nomens: куќа → куќата, книга → книгата, небо → небото, јаболко → јаболкото. Bei maskulinen Wörtern steht meist -от: дом → домот, стан → станот. (Mit -ов und -он heißt es »dieser« und »jener«.)
+N: Das Adjektiv steht vor dem Nomen: нова книга. Manche Adjektive verlieren einen Vokal: топол → топла, топло.
+W: црвен | rot
+W: син | blau
+W: зелен | grün
+W: жолт | gelb
+W: бел | weiß
+W: црн | schwarz
+W: кафеав | braun
+W: мал | klein
+W: нов | neu
+W: убав | schön
+W: лош | schlecht
+W: топол | warm
+W: студен | kalt
+W: куќа | Haus
+W: книга | Buch
+W: небо | Himmel
+W: многу | sehr, viel
+S: Небото е сино. | Der Himmel ist blau.
+S: Јаболкото е црвено. | Der Apfel ist rot.
+S: Куќата е голема. | Das Haus ist groß.
+S: Ова е нова книга. | Das ist ein neues Buch.
+S: Кафето е топло. | Der Kaffee ist warm.
+S: Водата е студена. | Das Wasser ist kalt.
+S: Таа има бела куќа. | Sie hat ein weißes Haus.
+G: Куќата е ___. | голема | голем | големо | Das Haus ist groß.
+G: Јаболкото е ___. | црвено | црвен | црвена | Der Apfel ist rot.
+G: Книгата е ___. | нова | нов | ново | Das Buch ist neu.
+G: Кафето е ___. | топло | топол | топла | Der Kaffee ist warm.
+
+@ a1_time | A1 | Wochentage und Uhrzeit | Време
+N: Wochentage schreibt man klein: понеделник, вторник, среда, четврток, петок, сабота, недела. »Недела« bedeutet Sonntag; die Woche heißt »седмица«.
+N: »Во« + Wochentag: во петок (am Freitag), во сабота (am Samstag). Nach der Zeit fragt man: »Колку е часот?« – Antwort: »Часот е пет.«
+N: »Беше« ist die Vergangenheit von »е« (war): Вчера беше недела. Die Zukunft bildet man mit »ќе«: Утре ќе биде вторник.
+W: понеделник | Montag
+W: вторник | Dienstag
+W: среда | Mittwoch
+W: четврток | Donnerstag
+W: петок | Freitag
+W: сабота | Samstag
+W: недела | Sonntag
+W: денес | heute
+W: утре | morgen
+W: вчера | gestern
+W: сега | jetzt
+W: час | Stunde, Uhr
+W: минута | Minute
+W: седмица | Woche
+W: утро | Morgen, Vormittag
+W: вечер | Abend
+W: ноќ | Nacht
+S: Денес е понеделник. | Heute ist Montag.
+S: Утре е вторник. | Morgen ist Dienstag.
+S: Вчера беше недела. | Gestern war Sonntag.
+S: Колку е часот? | Wie spät ist es?
+S: Часот е пет. | Es ist fünf Uhr.
+S: Во сабота не работам. | Am Samstag arbeite ich nicht.
+S: Една седмица има седум дена. | Eine Woche hat sieben Tage.
+G: Денес ___ среда. | е | сум | сме | Heute ist Mittwoch.
+G: Вчера ___ вторник. | беше | е | ќе | Gestern war Dienstag.
+G: Во ___ не работам. | недела | вчера | сега | Am Sonntag arbeite ich nicht.
+G: Колку ___ часот? | е | сум | си | Wie spät ist es?
+
+@ a1_city | A1 | Stadt und Orte | Град и места
+N: Ortsangaben: во (in), на (auf, an), од (von, aus), до (bis, bei), кај (bei, zu einer Person). »Во« steht bei Ländern, Städten und Gebäuden (во училиште), »на« bei Plätzen und Veranstaltungen (на плоштад, на работа).
+N: Der Artikel hängt am Wort: станица → станицата, музеј → музејот, мост → мостот, плоштад → плоштадот.
+N: »Каде« heißt »wo« und »wohin«. Es gibt keinen Unterschied zwischen Ort und Richtung: Каде си? (Wo bist du?) – Каде одиш? (Wohin gehst du?)
+W: улица | Straße
+W: стан | Wohnung
+W: училиште | Schule
+W: болница | Krankenhaus
+W: пошта | Post
+W: банка | Bank
+W: продавница | Geschäft
+W: пазар | Markt
+W: ресторан | Restaurant
+W: станица | Bahnhof, Haltestelle
+W: парк | Park
+W: музеј | Museum
+W: црква | Kirche
+W: мост | Brücke
+W: плоштад | Platz
+W: каде | wo, wohin
+W: блиску | nah
+W: далеку | weit
+S: Каде е станицата? | Wo ist der Bahnhof?
+S: Станицата е блиску. | Der Bahnhof ist in der Nähe.
+S: Банката е далеку. | Die Bank ist weit weg.
+S: Одам во продавница. | Ich gehe in den Laden.
+S: Живеам во мал град. | Ich lebe in einer kleinen Stadt.
+S: Скопје е главниот град на Северна Македонија. | Skopje ist die Hauptstadt von Nordmazedonien.
+S: Музејот е на плоштадот. | Das Museum ist am Platz.
+G: Каде ___ банката? | е | сум | сте | Wo ist die Bank?
+G: Живеам ___ мал град. | во | на | од | Ich lebe in einer kleinen Stadt.
+G: Одам ___ училиште. | во | од | кај | Ich gehe zur Schule.
+G: ___ е банката? | Каде | Колку | Кој | Wo ist die Bank?
+
+@ a1_verbs | A1 | Die wichtigsten Verben | Глаголи
+N: Die meisten Verben haben im Präsens die Endungen -ам, -аш, -а, -аме, -ате, -аат: читам, читаш, чита, читаме, читате, читаат.
+N: Andere Verben haben -и- oder -е- im Stamm: учам, учиш, учи, учиме, учите, учат. – одам, одиш, оди, одиме, одите, одат. Du erkennst sie an der 3. Person: чита (a-Verb), учи (i-Verb), јаде (e-Verb).
+N: »Дали« leitet eine Ja/Nein-Frage ein: Дали зборуваш германски? Es steht am Satzanfang und entspricht der deutschen Wortstellung mit Frageton.
+N: Das Mazedonische hat keinen Infinitiv. Im Wörterbuch steht deshalb die 1. Person Singular: »читам« heißt »ich lese« und wird für »lesen« benutzt.
+W: одам | ich gehe
+W: доаѓам | ich komme
+W: гледам | ich sehe, ich schaue
+W: слушам | ich höre
+W: читам | ich lese
+W: пишувам | ich schreibe
+W: учам | ich lerne
+W: знам | ich weiß, ich kann
+W: можам | ich kann
+W: правам | ich mache
+W: давам | ich gebe
+W: земам | ich nehme
+W: купувам | ich kaufe
+W: чекам | ich warte
+W: спијам | ich schlafe
+W: дома | zu Hause, nach Hause
+W: дали | ob (Fragewort)
+S: Јас читам книга. | Ich lese ein Buch.
+S: Ти пишуваш писмо. | Du schreibst einen Brief.
+S: Тој учи македонски. | Er lernt Mazedonisch.
+S: Ние одиме дома. | Wir gehen nach Hause.
+S: Тие купуваат леб. | Sie kaufen Brot.
+S: Дали зборуваш германски? | Sprichst du Deutsch?
+S: Не знам. | Ich weiß nicht.
+S: Таа гледа телевизија. | Sie sieht fern.
+G: Јас ___ книга. | читам | читаш | чита | Ich lese ein Buch.
+G: Ти ___ македонски. | учиш | учам | учат | Du lernst Mazedonisch.
+G: Тој ___ дома. | оди | одам | одиме | Er geht nach Hause.
+G: Ние ___ телевизија. | гледаме | гледам | гледа | Wir sehen fern.
+G: Тие ___ леб. | купуваат | купуваш | купувам | Sie kaufen Brot.
