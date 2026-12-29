@@ -73,8 +73,8 @@ Rules and controls for each game, with screenshots: [The games](docs/games.md).
 | --- | --- | --- | --- |
 | <img src="docs/images/match3.png" width="200" alt="Juwelen: a grid of diamonds, circles, triangles and squares in black, white and grey"> | <img src="docs/images/sudoku.png" width="200" alt="Sudoku grid with a number pad below"> | <img src="docs/images/suchbild.png" width="200" alt="Suchbild: two almost identical pictures of office objects, one above the other"> | <img src="docs/images/tangram.png" width="200" alt="Tangram: a half-filled outline and the remaining pieces below"> |
 
-All games share the same header and menu, save by themselves and keep statistics. In versions built from the current source,
-**Menü > Info** shows the address of this repository; release v1.0 does not have this entry yet.
+All games share the same header and menu, save by themselves and keep statistics. **Menü > Info** shows the address of this
+repository.
 
 ## Mazedonisch lernen
 

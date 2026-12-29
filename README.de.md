@@ -73,8 +73,8 @@ Regeln und Bedienung jedes Spiels, mit Bildern: [Die Spiele](docs/games.de.md).
 | --- | --- | --- | --- |
 | <img src="docs/images/match3.png" width="200" alt="Juwelen: ein Feld aus Rauten, Kreisen, Dreiecken und Quadraten in Schwarz, Weiß und Grau"> | <img src="docs/images/sudoku.png" width="200" alt="Sudoku-Gitter mit Zifferntasten darunter"> | <img src="docs/images/suchbild.png" width="200" alt="Suchbild: zwei fast gleiche Bilder mit Bürogegenständen übereinander"> | <img src="docs/images/tangram.png" width="200" alt="Tangram: ein halb gefüllter Umriss, darunter die übrigen Teile"> |
 
-Alle Spiele haben dieselbe Kopfzeile und dasselbe Menü, speichern von selbst und führen eine Statistik. In Fassungen aus dem
-aktuellen Quellcode zeigt **Menü > Info** die Adresse dieses Repositorys; im Release v1.0 fehlt der Eintrag noch.
+Alle Spiele haben dieselbe Kopfzeile und dasselbe Menü, speichern von selbst und führen eine Statistik. **Menü > Info** zeigt
+die Adresse dieses Repositorys.
 
 ## Mazedonisch lernen
 

@@ -11,7 +11,7 @@ The top bar shows the title, up to two buttons and **Menü** (menu). The menu al
 | Neues Spiel (new game) | Starts again. Many games list their own entries for difficulty or variant above it. |
 | Spielregeln (rules) | The rules in short, in German |
 | Statistik (statistics) | Games played and won, best results |
-| Info | Address of this repository (not yet in release v1.0) |
+| Info | Address of this repository |
 | Beenden (quit) | Saves and closes the game |
 
 Games are saved when you quit and continue at the same point next time. Saved games are on the reader in `system/state/`.

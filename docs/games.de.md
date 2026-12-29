@@ -11,7 +11,7 @@ Oben stehen der Titel, bis zu zwei Knöpfe und **Menü**. Im Menü findest du im
 | Neues Spiel | Beginnt neu. Viele Spiele haben darüber eigene Einträge für Schwierigkeit oder Variante. |
 | Spielregeln | Die Regeln in Kurzform |
 | Statistik | Gespielte und gewonnene Partien, Bestwerte |
-| Info | Adresse dieses Repositorys (noch nicht im Release v1.0) |
+| Info | Adresse dieses Repositorys |
 | Beenden | Speichert und schließt das Spiel |
 
 Beim Beenden wird gespeichert, beim nächsten Start geht es an derselben Stelle weiter. Spielstände liegen auf dem Reader unter
