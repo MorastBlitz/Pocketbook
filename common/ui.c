@@ -279,7 +279,16 @@ int ui_header_hit(int px, int py)
 /* menu                                                                */
 /* ================================================================== */
 
-static imenu menu_buf[24];
+static imenu menu_buf[26];
+static const char *menu_app;
+static void (*menu_user_cb)(int id);
+
+/* "Info" is the same in every app, so it is handled here and not in the apps. */
+static void menu_dispatch(int id)
+{
+    if (id == UI_M_INFO) ui_info(menu_app, UI_INFO_TEXT);
+    else if (menu_user_cb) menu_user_cb(id);
+}
 
 void ui_menu(const char *appname, const UiMenuItem *items, int nitems, int std,
              const char *new_label, void (*cb)(int id))
@@ -304,10 +313,14 @@ void ui_menu(const char *appname, const UiMenuItem *items, int nitems, int std,
     STD(UI_STD_RULES, UI_M_RULES, "Spielregeln");
     STD(UI_STD_STATS, UI_M_STATS, "Statistik");
 #undef STD
+    menu_buf[n].type = ITEM_ACTIVE; menu_buf[n].index = UI_M_INFO;
+    menu_buf[n].text = (char *)"Info"; menu_buf[n].submenu = NULL; n++;
     menu_buf[n].type = ITEM_ACTIVE; menu_buf[n].index = UI_M_QUIT;
     menu_buf[n].text = (char *)"Beenden"; menu_buf[n].submenu = NULL; n++;
     memset(&menu_buf[n], 0, sizeof(imenu));
-    OpenMenu(menu_buf, 0, SW - UI_PAD - SW / 2, UI_TB, cb);
+    menu_app = appname;
+    menu_user_cb = cb;
+    OpenMenu(menu_buf, 0, SW - UI_PAD - SW / 2, UI_TB, menu_dispatch);
 }
 
 /* ================================================================== */

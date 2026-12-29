@@ -131,8 +131,8 @@ int main(void)
         if (ok) check_lesson(&l, "practice");
     }
     /* save / load */
-    CHECK(sv_save(&s, "/private/tmp/claude-501/-Volumes-home--Coding-Pocketbook-Verse-Pro/d42ede70-634a-4927-b2ce-59a5cb23d0eb/scratchpad/t.sav"), "save");
-    { static Save t; CHECK(sv_load(&t, "/private/tmp/claude-501/-Volumes-home--Coding-Pocketbook-Verse-Pro/d42ede70-634a-4927-b2ce-59a5cb23d0eb/scratchpad/t.sav") && t.xp == s.xp, "load"); }
+    CHECK(sv_save(&s, "/tmp/mk_test.sav"), "save");
+    { static Save t; CHECK(sv_load(&t, "/tmp/mk_test.sav") && t.xp == s.xp, "load"); }
     /* streak rules */
     { static Save t; int d = 26000;
       sv_init(&t, d); sv_roll(&t, d);

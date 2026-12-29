@@ -5,7 +5,7 @@
  *     [ Title ...................... ( Action 1 ) ( Action 2 ) ( Menü ) ]
  * and every app menu has the same structure:
  *     <app specific entries>
- *     Neues Spiel / Spielregeln / Statistik / Beenden
+ *     Neues Spiel / Spielregeln / Statistik / Info / Beenden
  */
 #ifndef UI_H
 #define UI_H
@@ -37,7 +37,12 @@ int  ui_inside(int px, int py, int x, int y, int w, int h);
 
 /* ---- menu -------------------------------------------------------- */
 typedef struct { int id; const char *label; int enabled; } UiMenuItem;
-enum { UI_M_NEW = 900, UI_M_RULES, UI_M_STATS, UI_M_QUIT };
+enum { UI_M_NEW = 900, UI_M_RULES, UI_M_STATS, UI_M_QUIT, UI_M_INFO };
+/* "Info" is part of every menu and handled in ui.c; the callback never sees UI_M_INFO. */
+#define UI_REPO_URL  "https://github.com/MorastBlitz/Pocketbook"
+#define UI_INFO_TEXT "Teil der PocketBook-Apps von MorastBlitz.\n\n" \
+                     "Quellcode, Anleitung und neue Versionen:\n" UI_REPO_URL "\n\n" \
+                     "Freie Software unter der MIT-Lizenz, ohne Gew\xC3\xA4hr."
 #define UI_STD_NEW   1
 #define UI_STD_RULES 2
 #define UI_STD_STATS 4

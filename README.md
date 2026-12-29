@@ -1,153 +1,127 @@
-# PocketBook Verse Pro – Spielesammlung und Mazedonisch-Lernapp
+# PocketBook games and Macedonian course
 
-Eigene Spiele und eine Lern-App für den **PocketBook Verse Pro (PB634, Firmware 6.x, SDK B288)**, geschrieben in C
-gegen das InkView-SDK. Alle Apps teilen sich dieselbe Bedienoberfläche (`common/ui.c`): Kopfzeile mit Titel,
-Aktionen und **Menü**, dazu Dialoge, Schaltflächen und ein einheitliches Menü (App-Einträge, Neues Spiel,
-Spielregeln, Statistik, Beenden). Die Oberfläche ist auf E-Ink ausgelegt: Schwarz-Weiß-Grau, große Touch-Flächen,
-wenig Neuzeichnen.
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-> Die fertig gebauten `.app`-Dateien liegen unter **Releases**. Wer nur installieren will, braucht den Quellcode nicht.
+English · [Deutsch](README.de.md)
 
-## Inhalt
+20 games and puzzles and a Macedonian course for the PocketBook Verse Pro e-reader, written in C for e-ink: black, white and grey,
+large touch areas, few screen updates. **The apps are in German**; the course teaches Macedonian to German speakers.
 
-| App | Ordner | Beschreibung |
-|---|---|---|
-| Solitär | `solitaire/` | Klassisches Kartensolitär |
-| Juwelen | `match3/` | Match-3 |
-| Mahjong | `mahjong/` | Mahjong-Solitär |
-| Denksport | `denksport/` | Rätselsammlung mit Generator (`gen.c`) |
-| Mühle | `muehle/` | Mühle gegen Alpha-Beta-KI |
-| Black Jack | `blackjack/` | Black Jack (Karten aus `common/cards.c`) |
-| Sudoku | `sudoku/` | Klassisch und Diagonal |
-| Landpartie | `landpartie/` | Eigenes Legespiel auf Sechseckfeldern |
-| Mazedonisch lernen | `makedonisch/` | Duolingo-artiger Kurs, siehe unten |
-| Gleitpfeile, Formsortierer, Flottenduell, Suchbild, Kartenduell, Kistenschieber, Minensucher, Musterreihe, Ringe lösen, Schiebepuzzle, Tangram, Zahlenschloss | `gleitpfeile/`, `formsortierer/`, `flotte/`, `suchbild/`, `kartenduell/`, `kisten/`, `minen/`, `muster/`, `ringe/`, `schiebepuzzle/`, `tangram/`, `zahlenschloss/` | Zwölf Denk- und Knobelspiele auf dem gemeinsamen Rahmen `common/app.c` (Speichern, Rückgängig, Statistik, Menü) |
+<img src="docs/images/overview.png" width="100%" alt="Four apps side by side: the hexagon tile game Landpartie, a card duel with a wolf card selected, new Macedonian words with German translations, and a Mahjong pyramid">
 
-Jede App hat ihre eigene Logik in `logic.c` bzw. `gen.c`, getrennt von der Oberfläche in `main.c`. Dadurch lässt sich
-die Logik ohne Gerät auf dem Mac testen (`test_logic.c` pro App).
+<sub>Landpartie, Kartenduell, Mazedonisch lernen and Mahjong. All screenshots come from the Mac simulator, so the font differs from the one on the device.</sub>
+
+**Tested only on a PocketBook Verse Pro** (PB634, firmware 6.x). The apps may run on other PocketBook models, but we have not tried it.
+
+**Unofficial hobby project**, not affiliated with or endorsed by PocketBook.
+
+## What you need
+
+| | |
+| --- | --- |
+| **E-reader** | PocketBook Verse Pro (PB634) with firmware 6.x, the only model tested |
+| **To install** | A computer and a USB cable. Python 3 if you want the apps with icons on the home screen. |
+| **To build it yourself** | A Mac with Docker and the PocketBook SDK, see [Building](docs/building.md). Not needed for installing. |
+
+## Installing
+
+1. Download `PocketBook-Apps.zip` from the [latest release](../../releases/latest) and unpack it.
+2. Connect the reader by USB and choose the mode for transferring files.
+3. Copy the contents of the unpacked `applications` folder into the `applications` folder on the reader. You can also pick
+   single `.app` files.
+4. Optional, for icons on the home screen: open a terminal in the unpacked folder and run the script with the path to your
+   reader. On a Mac that is usually:
+
+   ```sh
+   python3 register.py "/Volumes/NO NAME"
+   ```
+
+   The script expects all apps and icons to be installed. It adds them to `system/config/desktop/view.json` and first saves the
+   original as `view.json.vor-eigenen-apps`.
+5. Eject the reader. The games are now under applications.
+
+To remove an app, delete its `.app` file. If you used the script, also copy the saved `view.json` back.
+
+## What is included
+
+| Game | What it is |
+| --- | --- |
+| **Solitär** | Klondike solitaire, drawing one or three cards |
+| **Juwelen** | Match three gems, 100 levels |
+| **Mahjong** | Mahjong solitaire with three layouts |
+| **Denksport** | Eight kinds of puzzles for maths, logic, perception and memory, with daily training |
+| **Mühle** | Nine men's morris against the computer, three levels |
+| **Black Jack** | Against the bank, with doubling and splitting |
+| **Sudoku** | Classic and diagonal, three levels |
+| **Landpartie** | Build a landscape from hexagon tiles |
+| **Gleitpfeile** | Send every arrow out of the field |
+| **Formsortierer** | Sort shapes into tubes |
+| **Flottenduell** | Sink the computer's fleet |
+| **Suchbild** | Spot the differences or find objects, in twelve rooms |
+| **Kartenduell** | Duel of two mages with cards, against the computer or for two players |
+| **Kistenschieber** | Push boxes onto their targets |
+| **Minensucher** | Minesweeper, almost always solvable without guessing |
+| **Musterreihe** | Which symbol comes next? |
+| **Ringe lösen** | Turn interlocked rings until they come apart |
+| **Schiebepuzzle** | Sliding number puzzle, 3×3 to 5×5 |
+| **Tangram** | Fill outlines with seven pieces, including 40 named pictures |
+| **Zahlenschloss** | Work out the code from clues |
+
+Rules and controls for each game, with screenshots: [The games](docs/games.md).
+
+| Juwelen | Sudoku | Suchbild | Tangram |
+| --- | --- | --- | --- |
+| <img src="docs/images/match3.png" width="200" alt="Juwelen: a grid of diamonds, circles, triangles and squares in black, white and grey"> | <img src="docs/images/sudoku.png" width="200" alt="Sudoku grid with a number pad below"> | <img src="docs/images/suchbild.png" width="200" alt="Suchbild: two almost identical pictures of office objects, one above the other"> | <img src="docs/images/tangram.png" width="200" alt="Tangram: a half-filled outline and the remaining pieces below"> |
+
+All games share the same header and menu, save by themselves and keep statistics. In versions built from the current source,
+**Menü > Info** shows the address of this repository; release v1.0 does not have this entry yet.
 
 ## Mazedonisch lernen
 
-Ein Kurs für Anfänger ohne Vorkenntnisse (Nordmazedonien, Standardsprache) von **A1 bis B2** mit Wortschatz,
-Kyrillisch-Schrift und Grammatik. Kerndaten: 49 Einheiten, 735 Wörter, 312 Sätze, 162 Lückenübungen.
+A course from the alphabet to about level B2: 49 units, 735 words, 312 sentences and 162 gap exercises, with spaced repetition,
+daily goals and a cyrillic keyboard. You also write the letters with your finger, and the app checks them. There is no sound; a
+transliteration helps with pronunciation.
 
-**Lernpfad.** Fünf Azbuka-Einheiten (Alphabet) und danach Themeneinheiten pro Stufe. Jede Einheit hat vier Lektionen
-(Wörter 1, Wörter 2, Sätze und Grammatik, Test), am Ende jeder Stufe steht ein Abschlusstest. Die Alphabet-Einheiten
-haben Buchstaben, Schreiben, Wörter lesen und Test. Zu jeder Einheit gibt es Hinweise (Grammatik und Kultur).
+| New words | Writing letters | Practice |
+| --- | --- | --- |
+| <img src="docs/images/makedonisch-words.png" width="270" alt="Three new Macedonian words with transliteration and German translation, one with its Strumica dialect form"> | <img src="docs/images/makedonisch-write.png" width="270" alt="Writing field with a grey letter A to trace and numbered starting points"> | <img src="docs/images/makedonisch-practice.png" width="270" alt="Practice page with review, quick round, writing, reading, typing and the alphabet table"> |
 
-**Übungsarten.** Karteikarten, Auswahlfragen (Mazedonisch → Deutsch, Deutsch → Mazedonisch, Lautschrift,
-Buchstabenlaut, Buchstabe finden, Satz verstehen, Lückensatz), Wortkacheln, Tippen auf einer kyrillischen
-Bildschirmtastatur und **Buchstaben mit dem Finger schreiben**. Die Handschrifterkennung (`recog.c`) vergleicht den
-Strich mit hinterlegten Strichskeletten (`tools/mk_glyphs.py`) per Chamfer-Distanz.
+Where known, the app also shows the form used in the Strumica dialect. These forms are derived by rules, are only an approximation
+and **have not been checked by native speakers**. More about this and about adding your own words: [The Macedonian course](docs/macedonian.md).
 
-**Lernlogik und Spielelemente.** Wiederholung nach Leitner-Kästen mit Fälligkeitsdaten, 5 Herzen (abschaltbar),
-Erfahrungspunkte, Tagesziel, Serie mit Eisschutz, Ränge, drei Tagesaufgaben (Herausforderungen), 37
-Auszeichnungen, Blitzrunde sowie die Bereiche Üben, Lesen, Tippen und Buchstaben.
+## Documentation
 
-**Strumica-Dialekt.** Zu Wörtern und Sätzen wird, wo bekannt, parallel die Form des Strumica-Dialekts angezeigt
-(graue Zeile „Струмица: …“), im Menü abschaltbar. Die Formen entstehen **regelbasiert** aus den auf der
-mazedonischen und englischen Wikipedia dokumentierten Merkmalen (он/она/оно/они, нии/вии, у/уф statt во, Artikel -о,
-нејн). Das ist eine Näherung und deckt nur einen Teil der Einträge ab (rund 105 von etwa 1050). Eigene
-Korrekturen stehen in `makedonisch/data/strumica.tsv` (Standardform, Tabulator, Strumica-Form) und haben Vorrang.
-Sie sind nicht von Muttersprachlern geprüft.
+| | |
+| --- | --- |
+| [The games](docs/games.md) | Rules, controls and menu entries |
+| [The Macedonian course](docs/macedonian.md) | How learning works, dialect, font, extending the course |
+| [Building](docs/building.md) | SDK, building, installing, simulator, tests, adding a game |
 
-**Kyrillische Schrift.** Standardmäßig wird die Gerätschrift benutzt. Optional lässt sich im Menü DejaVu Sans
-umschalten. Dafür müssen `DejaVuSans.ttf` und `DejaVuSans-Bold.ttf` nach `/mnt/ext1/system/fonts/` auf dem Gerät
-kopiert werden (`install-all.sh` erledigt das nicht automatisch; die Schriftdateien liegen nicht im Repository).
+## How it works
 
-### Kursdaten erweitern
+Each app is one C program for InkView, PocketBook's own interface library. Rules and drawing are kept apart, so the rules can be
+tested on a Mac without the reader.
 
-Der Kurs steht in `makedonisch/data/*.txt`; `tools/make_mk.py` erzeugt daraus `makedonisch/data.c` und
-`glyphs.c` (Lautschrift entsteht automatisch).
+| Folder | Contents |
+| --- | --- |
+| `common/` | Shared interface (`ui.c`), game framework (`app.c`), playing cards and pictures |
+| `<game>/` | `main.c` (screen and input), usually `logic.c` (rules) and `test_logic.c` (test) |
+| `makedonisch/` | The course, with its content in `data/*.txt` |
+| `sim/` | Simulator that runs the apps on a Mac and takes screenshots |
+| `icons/`, `tools/` | Icons, home screen entry and generators for course data and pictures |
+| `docker/` | Build environment |
 
-```
-@ id | A1 | Deutscher Titel | Македонски наслов [| alpha]   Einheit (Stufe A1–B2)
-L: А Б В                                                     Buchstaben einer Alphabet-Einheit
-N: Hinweistext                                               eine Zeile Grammatik/Kultur
-W: македонски | Deutsch                                       Vokabel
-S: Македонска реченица. | Deutscher Satz.                     Satz (höchstens 11 Wörter)
-G: Реченица со ___ празно место. | richtig | falsch1 | falsch2 | Deutsche Übersetzung    Lückenübung
-```
+## Credits
 
-Danach `python3 tools/make_mk.py` ausführen, die Host-Tests laufen lassen und neu bauen.
+- The symbols in Kartenduell and Suchbild come from [game-icons.net](https://game-icons.net) (CC BY 3.0). The artists are named in
+  [CREDITS.md](CREDITS.md).
+- The ideas for the twelve games from Gleitpfeile to Zahlenschloss come from the rule descriptions of
+  [PaperGames](https://github.com/YourChaosChris/PaperGames) by Christopher Müller (PolyForm Noncommercial 1.0.0). Code and
+  graphics are new.
+- The features of the Strumica dialect come from the [Macedonian](https://mk.wikipedia.org/wiki/Струмички_дијалект) and
+  [English](https://en.wikipedia.org/wiki/Strumica_dialect) Wikipedia.
 
-## Bauen und Installieren
+## License
 
-Voraussetzungen: macOS mit Docker (zum Beispiel Colima), das PocketBook-SDK **SDK_6.3.0 Release 6.8, SDK-B288**
-im Docker-Volume `pbsdk` und das Image `pbdev` (`docker/Dockerfile`). Das SDK selbst liegt nicht im Repository.
-
-```sh
-colima start                      # falls Docker nicht läuft
-docker build -t pbdev docker      # einmalig
-./install-all.sh                  # baut alle Apps, erzeugt Icons und kopiert alles auf das Gerät
-```
-
-`install-all.sh` baut jede App im Container (`build.sh`), erzeugt die Symbole (`icons/make_icons.py`), kopiert
-Apps und Symbole auf das eingehängte Gerät (`/Volumes/NO NAME`) und trägt sie über `icons/register.py` in
-`system/config/desktop/view.json` ein (idempotent, mit einmaliger Sicherung `view.json.vor-eigenen-apps`).
-Ohne angeschlossenes Gerät wird nur gebaut. Danach das Gerät auswerfen; die Spiele erscheinen unter
-Anwendungen.
-
-Hinweise:
-- In `view.json` müssen die Pfade absolut sein (`/mnt/ext1/applications/...`), sonst starten die Apps nicht.
-- Wenn Docker „Bad file descriptor“ meldet (veralteter SMB-Mount), hilft `colima restart`.
-- Jede App schreibt ihren Start in `system/state/apps.log`.
-
-### Nur die fertigen Apps installieren
-
-Aus dem Release die `.app`-Dateien in den Ordner `applications/` des Geräts kopieren. Die Symbole liegen im
-Release-Archiv unter `applications/icons/`; damit die Apps mit Symbol auf dem Startbildschirm erscheinen, braucht es
-den Eintrag in `view.json` (`icons/register.py <Gerätepfad>`).
-
-## Mac-Simulator
-
-`sim/` enthält eine kleine InkView-Nachbildung, mit der sich jede App am Mac ohne Gerät ausführen lässt.
-Sie liest Befehle von der Standardeingabe (`tap x y`, `drag x1 y1 x2 y2`, `down`/`move`/`up`, `key`, `menu id`,
-`run`, `shot name`, `quit`) und schreibt Bildschirmfotos als PGM.
-
-```sh
-sim/build.sh makedonisch /pfad/zum/ausgabeordner
-```
-
-Benötigt FreeType (`pkg-config freetype2`).
-
-## Tests
-
-Die Logik jeder App lässt sich am Mac testen, ohne SDK:
-
-```sh
-cd makedonisch
-cc -std=gnu99 -Wall -o /tmp/tl test_logic.c logic.c data.c && /tmp/tl      # „all checks passed“
-cc -std=gnu99 -Wall -o /tmp/tr test_recog.c recog.c glyphs.c data.c && /tmp/tr
-```
-
-Die übrigen Apps haben jeweils eine `test_logic.c` (bei Denksport `test_gen.c`), die mit der `logic.c` der App
-übersetzt wird.
-
-## Aufbau des Repositorys
-
-```
-common/        gemeinsame Oberfläche (ui.c), App-Rahmen (app.c), Karten (cards.c), Grafiken (art.c)
-<app>/         main.c (Oberfläche), logic.c (Spiellogik), test_logic.c (Host-Test)
-makedonisch/   Lernapp: main.c, logic.c, recog.c, data/*.txt, generierte data.c und glyphs.c
-tools/         make_mk.py (Kursdaten), mk_glyphs.py (Strichskelette), make_art.py (Grafiken), Tangram-Figuren
-icons/         Symbole und Vorschaubilder, make_icons.py, register.py
-sim/           Mac-Simulator
-docker/        Dockerfile des Build-Images
-build.sh, install-all.sh
-```
-
-## Lizenzen und Quellen
-
-- Symbole für Kartenduell und Suchbild stammen von [game-icons.net](https://game-icons.net) (CC BY 3.0). Urheber und
-  Details stehen in [CREDITS.md](CREDITS.md).
-- Spielideen der zwölf Knobelspiele: Regelbeschreibungen von
-  [PaperGames](https://github.com/YourChaosChris/PaperGames) (PolyForm Noncommercial 1.0.0); Code und Grafik sind neu
-  erstellt.
-- Die Dialektmerkmale für Strumica stammen aus der
-  [mazedonischen](https://mk.wikipedia.org/wiki/Струмички_дијалект) und der
-  [englischen](https://en.wikipedia.org/wiki/Strumica_dialect) Wikipedia.
-- Für die Lernapp ist die DejaVu-Schrift optional und nicht Teil dieses Repositorys.
-
-Der Quellcode dieses Repositorys steht unter der [MIT-Lizenz](LICENSE). Für die oben genannten Fremdanteile
-(Symbole, Spielideen) gelten deren eigene Bedingungen.
+The code in this repository is under the [MIT License](LICENSE). The game-icons.net symbols keep their own license, also where they
+appear in the screenshots. The PocketBook SDK is not included.

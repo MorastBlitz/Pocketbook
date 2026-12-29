@@ -137,5 +137,5 @@ if __name__ == "__main__":
                 d.ellipse([pts[0][0] - 5, pts[0][1] - 5, pts[0][0] + 5, pts[0][1] + 5], fill=0)
             d.text((ox - 18, oy - 20), ch if k == 0 else ch.lower(), fill=120, font=f)
             n += 1
-    im.save("/private/tmp/claude-501/-Volumes-home--Coding-Pocketbook-Verse-Pro/d42ede70-634a-4927-b2ce-59a5cb23d0eb/scratchpad/glyphs_preview.png")
+    im.save("/tmp/glyphs_preview.png")
     print("ok")

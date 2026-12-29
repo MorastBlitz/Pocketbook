@@ -30,11 +30,25 @@ void DrawLine(int x1, int y1, int x2, int y2, int c)
     for (;;) { px(x1, y1, grey(c)); if (x1 == x2 && y1 == y2) break;
         if (2 * e >= dy) { e += dy; x1 += sx; } else { e += dx; y1 += sy; } }
 }
+void DrawRect(int x, int y, int w, int h, int c)
+{ FillArea(x, y, w, 1, c); FillArea(x, y + h - 1, w, 1, c); FillArea(x, y, 1, h, c); FillArea(x + w - 1, y, 1, h, c); }
+void DrawRectRound(int x, int y, int w, int h, int c, int r)
+{
+    int i, j, x1 = x + w - 1, y1 = y + h - 1;
+    FillArea(x + r, y, w - 2 * r, 1, c); FillArea(x + r, y1, w - 2 * r, 1, c);
+    FillArea(x, y + r, 1, h - 2 * r, c); FillArea(x1, y + r, 1, h - 2 * r, c);
+    for (j = 0; j < r; j++) for (i = 0; i < r; i++) {      /* corners: pixels at distance r from the centre */
+        int d = (r - i) * (r - i) + (r - j) * (r - j);
+        if (d > r * r || d <= (r - 1) * (r - 1)) continue;
+        DrawPixel(x + i, y + j, c); DrawPixel(x1 - i, y + j, c); DrawPixel(x + i, y1 - j, c); DrawPixel(x1 - i, y1 - j, c);
+    }
+}
 void SetClip(int x, int y, int w, int h)
 { cx0 = x < 0 ? 0 : x; cy0 = y < 0 ? 0 : y; cx1 = x + w > W ? W : x + w; cy1 = y + h > H ? H : y + h; }
 void ClearScreen(void) { memset(fb, 255, sizeof fb); }
 void FullUpdate(void) {}
 void PartialUpdate(int x, int y, int w, int h) { (void)x; (void)y; (void)w; (void)h; }
+void DynamicUpdate(int x, int y, int w, int h) { (void)x; (void)y; (void)w; (void)h; }
 void DynamicUpdateBW(int x, int y, int w, int h) { (void)x; (void)y; (void)w; (void)h; }
 ifont *OpenFont(const char *name, int size, int aa)
 { ifont *f = calloc(1, sizeof *f); (void)aa; f->size = size; f->bold = strcmp(name, "bold") == 0; return f; }

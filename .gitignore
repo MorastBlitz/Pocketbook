@@ -7,3 +7,5 @@
 __pycache__/
 *.pyc
 puzzles/
+# Reste vom Netzlaufwerk (SMB)
+.smbdelete*
